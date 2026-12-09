@@ -965,6 +965,38 @@ export const SEED_POSTS: SocialPost[] = [
     createdAt: "2026-08-10T12:00:00.000Z",
     updatedAt: "2026-08-10T12:00:00.000Z",
   },
+
+  // ── MONTESSORI GENTLY EXPLAINED · MATH ────────────────────────────────────
+  {
+    id: "counting-teens",
+    date: null,
+    title: "Carousel — Counting teens (teens & tens)",
+    format: "carousel",
+    pillar: "Montessori Gently Explained",
+    channel: "Instagram Carousel",
+    images: [
+      img(
+        "counting-teens-1.png",
+        "A child at a low table touches a row of golden ten bars with coloured unit beads, laid out on red felt — building the numbers 11, 12, and 13. Caption bar: Counting teens. Numbers, built by hand.",
+      ),
+      img(
+        "counting-teens-2.png",
+        "Seashell card titled Exploring teens & tens, showing a golden ten bar plus four yellow unit beads equals 14, then counting by tens: 10, 20, 30, 40.",
+      ),
+    ],
+    caption:
+      "Exploring Teens & Tens!\n\nHow do children learn that 14 is made up of one ten and four units?\n\nIn the Montessori classroom, we introduce numbers through hands-on exploration, allowing children to physically build and discover mathematical relationships.\n\nUsing our Golden Beads and Teen Boards, children explore how quantities are formed, combining a group of ten with individual units to create numbers 11–19.\n\nAs they progress, children discover counting by tens: 10, 20, 30, 40, and beyond!\n\nThese experiences build an early understanding of place value, number patterns, and the decimal system.\n\nRather than simply memorizing numbers, children develop a meaningful understanding of how numbers work.\n\nFrom concrete experiences to abstract understanding, one bead at a time.",
+    hashtags:
+      "#StarlingMontessori #MontessoriMath #MontessoriMaterials #GoldenBeads #CapitolHillDC #WashingtonDC",
+    cta: "Come see the Primary Classroom in person. Book a tour through the link in our bio.",
+    bioLink: "/montessori",
+    notes:
+      "Theme: Counting Teens. Slide 1 is the classroom photo (teen bead work on red felt); slide 2 is the teens & tens explainer card. No date set yet — schedule when ready.",
+    locked: false,
+    status: "draft",
+    createdAt: "2026-12-09T12:00:00.000Z",
+    updatedAt: "2026-12-09T12:00:00.000Z",
+  },
 ];
 
 // Sort: dated posts ascending by date, backlog (date null) last. Ties broken by
