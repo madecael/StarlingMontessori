@@ -1,11 +1,11 @@
 ---
-title: "Primary Montessori opening Aug 2026 on Capitol Hill — Reserve your tour"
-description: "A new Primary classroom (ages 3–6) led by an AMI-trained guide opens August 2026 at Saint Mark Episcopal. Twelve seats. Reserve your tour."
+title: "Primary Montessori on Capitol Hill, ages 3–6 — Reserve your tour"
+description: "A small Primary classroom (ages 3–6) led by an AMI-trained guide at Saint Mark Episcopal on Capitol Hill. Now enrolling for January. Reserve your tour."
 persona: davidmaya
 eyebrow: "PRIMARY CLASSROOM · AGES 3–6"
 heroHeadline: "Starling Montessori School — a new Primary classroom on Capitol Hill, Washington DC."
 heroHeadlineHighlight: "Capitol Hill"
-heroSubhead: "Ages 3 to 6, twelve seats in our inaugural class, led by an AMI-trained guide — designed for families who want their child to grow inside an authentic, three-year Primary cycle without switching schools."
+heroSubhead: "Ages 3 to 6, a small class of twelve led by an AMI-trained guide — now welcoming new children for January, for families who want their child to grow inside an authentic, three-year Primary cycle."
 heroPhoto: "/images/photos/pink-tower-build.webp"
 heroAlt: "A Starling child carefully placing the top cube of the Pink Tower — a foundational Montessori sensorial material"
 heroLocation: "Saint Mark Episcopal Church · 301 A St SE · Capitol Hill · Ages 2.5–6"
@@ -37,17 +37,17 @@ blocks:
       - { quote: "Our family has had a wonderful experience at Starling Montessori School during these past few months.", attribution: "Monica, Starling Parent (2024–25)" }
       - { quote: "When we found Starling Montessori and took a tour, we knew immediately that it was a special place.", attribution: "Hannah, Current Starling Parent" }
   - type: timeline
-    eyebrow: "YOUR PATH TO AUGUST 2026"
-    title: "Four steps. About four months."
+    eyebrow: "YOUR PATH TO A JANUARY START"
+    title: "Four steps. A few weeks."
     steps:
-      - { label: "Tour", period: "May–June", final: false }
-      - { label: "Reserve", period: "June", final: false }
-      - { label: "Orientation", period: "July", final: false }
-      - { label: "First day", period: "Aug 2026", final: true }
+      - { label: "Tour", period: "This month", final: false }
+      - { label: "Reserve", period: "After your tour", final: false }
+      - { label: "Orientation", period: "Before day one", final: false }
+      - { label: "First day", period: "Jan 2027", final: true }
   - type: spaceShowcase
     eyebrow: "THE NEW SPACE"
     title: "Saint Mark Episcopal Church."
-    body: "A new classroom in the heart of Capitol Hill, designed for children ages 3 to 6 — stone walls, soft carpet, bright lighting, and a calm, prepared environment. A kitchenette, a separate nap room, and a children's bathroom. Garden access for picnics, with outdoor play at our Toddler Community's playground or a nearby Capitol Hill park. Decorated with diverse art and plants, the space is made to feel comforting and welcoming."
+    body: "A classroom in the heart of Capitol Hill, designed for children ages 3 to 6 — stone walls, soft carpet, bright lighting, and a calm, prepared environment. A kitchenette, a separate nap room, and a children's bathroom. Garden access for picnics, with outdoor play at our Toddler Community's playground or a nearby Capitol Hill park. Decorated with diverse art and plants, the space is made to feel comforting and welcoming."
     imageSlots:
       - "/images/photos/reading-group.webp"
       - "/images/photos/kids-working-shapes.webp"
@@ -78,7 +78,7 @@ blocks:
     eyebrow: "QUESTIONS PRIMARY PARENTS ASK"
     title: "Before you reserve."
     questions:
-      - { q: "When can I see the new classroom?", a: "Our Saint Mark classroom is open for in-person tours now, led by Fabienne or one of our Primary guides. A virtual option is also available if you're relocating." }
+      - { q: "When can I see the classroom?", a: "Our Saint Mark classroom is open for in-person tours now, led by Fabienne or one of our Primary guides. A virtual option is also available if you're relocating." }
       - { q: "Is AMI accreditation in place from day one?", a: "Our school is not AMI-accredited — that designation requires significant funding and at least five years of operation, and it remains a long-term goal. What we can promise is this: we hire AMI-trained guides, and our Primary classroom is led by one. The curriculum and prepared environment follow the AMI standard from day one." }
       - { q: "My child is already in Montessori — will materials transfer?", a: "Yes. We work with each transferring family to understand the materials and presentations your child has already received, and place them at the right point in our curriculum." }
       - { q: "What happens if our family relocates again?", a: "We provide a transcript-style summary of your child's Montessori work that any AMI school can use to continue placement. Families relocating internationally have used this with schools across Europe and Asia." }

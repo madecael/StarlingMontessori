@@ -1,6 +1,6 @@
 ---
 title: "Starling Montessori — Family-run, AMI-trained guides on Capitol Hill"
-description: "Soaring minds. Freeing potential. A family-run Montessori childcare center on Capitol Hill, D.C. Toddler Community + Primary Classroom opening August 2026."
+description: "Soaring minds. Freeing potential. A family-run Montessori childcare center on Capitol Hill, D.C. Toddler Community and Primary Classroom."
 hero:
   eyebrow: "OPEN ENROLLMENT"
   headline: "Soaring minds. Freeing potential."
@@ -24,7 +24,7 @@ blocks:
     title: "Two classrooms. One continuous Montessori path."
     programs:
       - eyebrow: "TODDLER COMMUNITY"
-        title: "Ages 16–36 months."
+        title: "Ages 24–36 months."
         ages: "ENROLLING NOW"
         body: "A small, calm classroom at Capitol Hill Presbyterian Church — your child's first community outside the home."
         photo: "/images/photos/toddlers-on-bench.webp"
@@ -32,12 +32,11 @@ blocks:
         cta: { label: "Learn more →", href: "/programs/toddler", variant: "ghost" }
       - eyebrow: "PRIMARY CLASSROOM"
         title: "Ages 3–6."
-        ages: "RESERVING NOW"
-        body: "A new Primary classroom led by an AMI-trained guide, opening at Saint Mark Episcopal — twelve seats in our inaugural class."
+        ages: "ENROLLING NOW"
+        body: "A small Primary classroom led by an AMI-trained guide at Saint Mark Episcopal — a class of twelve, now welcoming children for January."
         photo: "/images/photos/kids-working-shapes.webp"
         photoAlt: "Two Starling children sorting wooden geometric shapes onto a work mat — a sensorial Montessori material"
         cta: { label: "Learn more →", href: "/programs/primary", variant: "ghost" }
-        badge: "NEW · AUG 2026"
         dark: true
   - type: googleReviews
     eyebrow: "FAMILIES"

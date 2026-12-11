@@ -1,11 +1,11 @@
 ---
-title: "Toddler Program (16–36 months) · Starling Montessori"
-description: "Our small AMI Toddler Community on Capitol Hill — a gentle first community outside the home for ages 16–36 months."
+title: "Toddler Program (24–36 months) · Starling Montessori"
+description: "Our small AMI Toddler Community on Capitol Hill — a gentle first community outside the home for ages 24–36 months."
 slug: "programs/toddler"
 hero:
-  eyebrow: "TODDLER COMMUNITY · AGES 16–36 MONTHS"
+  eyebrow: "TODDLER COMMUNITY · AGES 24–36 MONTHS"
   headline: "Your child's first community."
-  subhead: "A small, calm AMI Toddler classroom at Capitol Hill Presbyterian Church — designed around the developmental needs of children 16 to 36 months."
+  subhead: "A small, calm AMI Toddler classroom at Capitol Hill Presbyterian Church — designed around the developmental needs of children 24 to 36 months."
   photo: "/images/photos/toddlers-on-bench.webp"
   photoAlt: "Three Starling toddlers sitting together on a bench at the school's red front door on Capitol Hill"
   ctas:

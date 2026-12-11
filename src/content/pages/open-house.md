@@ -40,7 +40,7 @@ blocks:
     title: "Don't see a time that works?"
     body: "Use the LP form to share context — relocating, transferring from another Montessori, or special timing — and we'll coordinate."
     primary: { label: "Toddler tour request", href: "/lp/toddler-capitol-hill#tour", variant: "pearly" }
-    secondary: { label: "Primary tour request (Aug 2026)", href: "/lp/primary-2026#tour", variant: "ghost" }
+    secondary: { label: "Primary tour request", href: "/lp/primary-2026#tour", variant: "ghost" }
     previewImage: "/social/qr-primary-tour.png"
     previewAlt: "QR code linking to Starling's Calendly page to schedule a Primary tour"
     previewLabel: "Scan to reserve"

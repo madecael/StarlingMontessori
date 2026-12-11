@@ -10,7 +10,7 @@ interface Props {
   photo: string;
   location: string;
   ctas: CTA[];
-  scarcity?: { opens: string; seats: string; reserved?: string };
+  scarcity?: { label?: string; opens: string; seats: string; reserved?: string };
   sessions?: { date: string; time: string }[];
   sessionsLocation?: string;
   alt?: string;
@@ -40,7 +40,7 @@ const heroImage = await getImageMeta(photo);
     <p class="text-lg text-cetacean-70 mt-5 leading-relaxed max-w-xl">{subhead}</p>
     {scarcity && (
       <div class="flex gap-6 mt-6 px-5 py-3.5 bg-white rounded-2xl border border-cetacean/10 max-w-md">
-        <div><div class="text-[11px] tracking-eyebrow text-cetacean-70">OPENS</div><div class="text-lg font-semibold text-cetacean">{scarcity.opens}</div></div>
+        <div><div class="text-[11px] tracking-eyebrow text-cetacean-70">{scarcity.label ?? "OPENS"}</div><div class="text-lg font-semibold text-cetacean">{scarcity.opens}</div></div>
         <div class="border-l border-cetacean/10 pl-6"><div class="text-[11px] tracking-eyebrow text-cetacean-70">SEATS</div><div class="text-lg font-semibold text-cetacean">{scarcity.seats}</div></div>
         {scarcity.reserved && (
           <div class="border-l border-cetacean/10 pl-6"><div class="text-[11px] tracking-eyebrow text-cetacean-70">RESERVED</div><div class="text-lg font-semibold text-pearly">{scarcity.reserved}</div></div>
