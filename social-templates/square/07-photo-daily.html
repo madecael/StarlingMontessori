@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Starling IG Square — Photo Daily (PhotoDaily) 1080×1080</title>
+<title>Starling IG Square — Photo Daily (photo + caption footer) 1080×1080</title>
 <link rel="stylesheet" href="../tokens.css">
 <style>
   html, body { margin: 0; }
@@ -15,13 +15,17 @@
 </head>
 <body>
   <div class="artboard">
-    <img src="../assets/photos/sound-game.webp" alt="" style="position:absolute; top:0; left:0; width:100%; height:900px; object-fit:cover;">
-    <div style="position:absolute; left:0; right:0; bottom:0; height:180px; background:#0C163D; display:flex; align-items:center; justify-content:space-between; padding:0 72px;">
+    <img src="../assets/photos/sound-game.webp" alt="" style="position:absolute; top:0; left:0; width:100%; height:860px; object-fit:cover;">
+    <!-- Caption footer (house standard for photo posts):
+         bird | sky divider | italic title (sky) + 1–2 line description (seashell).
+         Keep the title short; the description says what the child is doing. -->
+    <div style="position:absolute; left:0; right:0; bottom:0; height:220px; background:#0C163D; display:flex; align-items:center; padding:0 72px 0 64px; box-sizing:border-box;">
+      <img src="../assets/bird-cream.png" alt="Starling" style="height:116px; width:auto; object-fit:contain; display:block; flex:none;">
+      <div style="width:3px; height:136px; background:#66CEE7; border-radius:2px; margin:0 44px 0 52px; flex:none;"></div>
       <div>
-        <div style="font-family:var(--font-sans); font-weight:700; font-size:22px; letter-spacing:0.2em; text-transform:uppercase; color:#66CEE7;">A day at Starling</div>
-        <div style="font-family:var(--font-display); font-style:italic; font-weight:500; font-size:52px; color:#FFF7EB; margin-top:8px;">Busy hands, awakened minds.</div>
+        <div style="font-family:var(--font-display); font-style:italic; font-weight:500; font-size:50px; line-height:1.05; color:#66CEE7;">Busy hands, awakened minds.</div>
+        <div style="font-family:var(--font-sans); font-weight:400; font-size:30px; line-height:1.35; color:#FFF7EB; margin-top:12px; max-width:700px;">A basket of small treasures, a guide, and a game of listening for first&nbsp;sounds.</div>
       </div>
-      <img src="../assets/bird-cream.png" alt="Starling" style="height:84px; width:auto; object-fit:contain; display:block;">
     </div>
   </div>
 </body>

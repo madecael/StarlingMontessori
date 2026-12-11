@@ -50,6 +50,8 @@ step.
 1. Copy the closest existing template to a new, descriptively named file — e.g.
    copy `social-templates/square/06-tour-event.html` to
    `social-templates/square/07-my-new-card.html`.
+   **Photo posts** always start from `square/07-photo-daily.html`, which has the
+   house caption footer: bird | Sky Blue divider | italic title + short description.
 2. Edit the copy following the brand rules above and in
    `social-templates/README.md`.
 3. Render it:

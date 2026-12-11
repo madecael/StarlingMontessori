@@ -977,7 +977,7 @@ export const SEED_POSTS: SocialPost[] = [
     images: [
       img(
         "counting-teens-1.png",
-        "A child at a low table touches a row of golden ten bars with coloured unit beads, laid out on red felt — building the numbers 11, 12, and 13. Caption bar: Counting teens. Numbers, built by hand.",
+        "A child at a low table touches a row of golden ten bars with coloured unit beads, laid out on red felt — building the numbers 11, 12, and 13. Caption: Numbers, built by hand. With the teen beads, a ten and a few units become 11, 12, and 13.",
       ),
       img(
         "counting-teens-2.png",

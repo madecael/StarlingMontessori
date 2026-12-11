@@ -30,7 +30,7 @@ social-templates/
 | `square/04-quote-purple.html` | QuotePurple (Pearly bg) | — |
 | `square/05-tip-montessori.html` | TipMontessori (photo top + card) | spooning.webp |
 | `square/06-tour-event.html` | TourEvent (Seashell + date block) | — |
-| `square/07-photo-daily.html` | PhotoDaily (full-bleed + bottom bar) | sound-game.webp |
+| `square/07-photo-daily.html` | PhotoDaily (full-bleed photo + caption footer) | sound-game.webp |
 | `square/08-meet-founder.html` | MeetFounder (repurposed WelcomeStaff arch) | founder-portrait.webp |
 
 ### Stories (1080×1920)
@@ -105,6 +105,11 @@ Nothing below was invented as fact; these are flagged for you to confirm/replace
 - Vocabulary: "children" (never "kids"), "Toddler Community" / "Primary
   Classroom" / "guides" (never "Casa de Niños" / "teachers").
 - Headlines are sentence case, period-ended where the design has them.
+- **Photo posts use the caption footer** (house standard since Dec 2026): a navy
+  bar under the photo with the cream bird on the left, a thin Sky Blue vertical
+  divider, then a short italic title in Sky Blue over a one-to-two-line
+  description in Seashell. Copy `square/07-photo-daily.html` for any photo post
+  or photo carousel slide.
 
 ## Editing notes
 

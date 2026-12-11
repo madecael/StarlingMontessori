@@ -23,6 +23,12 @@ cp social-templates/square/06-tour-event.html social-templates/square/07-august-
 Use a short kebab-case basename that describes the content; the basename becomes
 the output filename.
 
+**Photo posts and photo carousel slides** always use the caption footer: copy
+`social-templates/square/07-photo-daily.html`. Under the photo is a navy bar with
+the cream bird on the left, a thin Sky Blue vertical divider, then a short italic
+title in Sky Blue over a one-to-two-line description in Seashell. Keep that layout;
+change only the photo, its crop, and the two lines of copy.
+
 ## 2. Edit the copy per brand rules
 
 Open the new file and edit the text only (keep the layout/token classes).
