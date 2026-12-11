@@ -5,10 +5,10 @@ persona: sarah
 eyebrow: "OPEN ENROLLMENT · TODDLER COMMUNITY"
 heroHeadline: "Not a chain. Not a lottery. A small Montessori Toddler Community on Capitol Hill, DC."
 heroHeadlineHighlight: "A small Montessori Toddler Community on Capitol Hill, DC."
-heroSubhead: "Family-run, with AMI-trained guides, for children ages 16 to 36 months. Two blocks from Eastern Market in Washington, DC — a place where every child is known by name."
+heroSubhead: "Family-run, with AMI-trained guides, for children ages 24 to 36 months. Two blocks from Eastern Market in Washington, DC — a place where every child is known by name."
 heroPhoto: "/images/photos/founder-with-child.webp"
 heroAlt: "Fabienne, founder of Starling Montessori, welcoming a toddler at the school's front door on Capitol Hill"
-heroLocation: "201 4th St SE · Capitol Hill Presbyterian Church · Ages 16–36 months"
+heroLocation: "201 4th St SE · Capitol Hill Presbyterian Church · Ages 24–36 months"
 heroCTAs:
   - { label: "Schedule a tour →", href: "#tour", variant: "pearly" }
   - { label: "How is this different?", href: "#why", variant: "outline" }
@@ -30,7 +30,7 @@ blocks:
     eyebrow: "FAMILIES"
     title: "From Starling parents."
     fallbackQuotes:
-      - { quote: "Our son started at Starling Montessori when he was just 18 months old, and now, at 2½, he absolutely loves going to school each day.", attribution: "Jennifer, Starling Parent (2024–25)" }
+      - { quote: "Our family has had a wonderful experience at Starling Montessori School during these past few months.", attribution: "Monica, Starling Parent (2024–25)" }
       - { quote: "When we found Starling Montessori and took a tour, we knew immediately that it was a special place.", attribution: "Hannah, Current Starling Parent" }
   - type: founderCard
     eyebrow: "MEET THE FOUNDER"
@@ -53,9 +53,9 @@ blocks:
     title: "Before you tour."
     questions:
       - { q: "What does AMI mean — and why does it matter?", a: "AMI (Association Montessori Internationale) is the organization founded by Maria Montessori herself. AMI-trained guides have completed a rigorous, multi-year diploma program directly anchored in her curriculum and child-development research. AMI is the strictest standard in the field." }
-      - { q: "Are you part of a chain?", a: "No. Starling is family-run, with one toddler classroom on Capitol Hill and a Primary classroom opening at Saint Mark Episcopal Church, 301 A St SE, Capitol Hill, Washington D.C. in August 2026. Fabienne meets every family personally." }
+      - { q: "Are you part of a chain?", a: "No. Starling is family-run, with one Toddler Community on Capitol Hill and a Primary Classroom (ages 3 to 6) at Saint Mark Episcopal Church, 301 A St SE, Capitol Hill, Washington D.C. Fabienne meets every family personally." }
       - { q: "How small is the classroom?", a: "Toddler runs at a 1:4 ratio (one guide for every four children) — well below the licensed maximum and a deliberate part of how we work. Every child is genuinely known." }
       - { q: "How does this compare to public Montessori?", a: "Public Montessori options on Capitol Hill (e.g. Logan, Lee) are lottery-based and free. Starling is private and tour-to-enroll — placement is certain when you reserve a seat." }
-      - { q: "What ages do you accept?", a: "Our Toddler Community welcomes children from 16 to 36 months. Our Primary Classroom (opening August 2026) is for ages 3 to 6." }
-      - { q: "When is the next open enrollment cycle?", a: "Enrollment is open now for the 2026–2027 year. Tours are running through August. We encourage families to schedule early — seats are limited." }
+      - { q: "What ages do you accept?", a: "Our Toddler Community welcomes children from 24 to 36 months. Our Primary Classroom is for ages 3 to 6." }
+      - { q: "When can my child start?", a: "Enrollment is open now, with children starting in January. Tours run every week. We encourage families to schedule early — seats are limited." }
 ---

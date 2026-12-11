@@ -13,8 +13,8 @@ blocks:
       - category: "About Starling"
         questions:
           - { q: "Who founded Starling?", a: "Fabienne Deaton, an AMI-certified guide with two AMI Diplomas (Primary 2.5–6 and Elementary 6–12), an M.Ed. in Montessori Education, and a Master's in International Education. She founded Starling to build the kind of small, family-run school she believes children deserve." }
-          - { q: "Are you part of a chain?", a: "No. Starling is family-run. We have one Toddler Community at 201 4th St SE, Capitol Hill Presbyterian Church, and a Primary Classroom opening at 301 A St SE, Saint Mark Episcopal Church, in August 2026." }
-          - { q: "Where is the school located?", a: "Toddler: 201 4th St SE, Capitol Hill Presbyterian Church. Primary (opening Aug 2026): 301 A St SE, Saint Mark Episcopal Church, Capitol Hill." }
+          - { q: "Are you part of a chain?", a: "No. Starling is family-run. We have one Toddler Community at 201 4th St SE, Capitol Hill Presbyterian Church, and a Primary Classroom at 301 A St SE, Saint Mark Episcopal Church." }
+          - { q: "Where is the school located?", a: "Toddler: 201 4th St SE, Capitol Hill Presbyterian Church. Primary: 301 A St SE, Saint Mark Episcopal Church, Capitol Hill." }
       - category: "The Montessori method"
         questions:
           - { q: "What does AMI mean?", a: "Association Montessori Internationale — the organization founded by Maria Montessori herself. AMI training is the most rigorous Montessori credential and the closest to the original method." }
@@ -64,7 +64,7 @@ blocks:
               If you've spent time in a Reggio or Waldorf classroom and loved it, you'll likely love a Montessori classroom too. Come tour, watch the children, and trust what you see.
       - category: "Programs"
         questions:
-          - { q: "What ages do you accept?", a: "Toddler: 16–36 months. Primary (opening Aug 2026): ages 3–6, including the kindergarten year." }
+          - { q: "What ages do you accept?", a: "Toddler: 24–36 months. Primary: ages 3–6, including the kindergarten year." }
           - { q: "What is the daily schedule?", a: "All days start at 8:00 AM. Toddler offers half-day (8:00–12:00), school-day (8:00–3:00), and full-day (8:00–5:00). Primary offers half-day (8:00–12:30) and full-day (8:00–3:30). Extended care options are listed below." }
           - { q: "Will the Primary continue through kindergarten?", a: "Yes. The AMI Primary cycle is a three-year experience, and children stay in the same classroom from age 3 through 6." }
       - category: "Admissions & Tuition"

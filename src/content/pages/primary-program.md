@@ -1,11 +1,11 @@
 ---
-title: "Primary Program (3–6) · Opening August 2026 · Starling Montessori"
-description: "Our new Primary classroom — led by an AMI-trained guide — opens at Saint Mark Episcopal in August 2026. Twelve seats, three-year cycle, ages 3–6."
+title: "Primary Program (3–6) · Starling Montessori"
+description: "Our Primary classroom at Saint Mark Episcopal, led by an AMI-trained guide. A class of twelve, three-year cycle, ages 3–6. Now enrolling for January."
 slug: "programs/primary"
 hero:
   eyebrow: "PRIMARY CLASSROOM · AGES 3–6"
-  headline: "Opening August 2026 at Saint Mark Episcopal."
-  subhead: "Our new Primary classroom, led by an AMI-trained guide — twelve seats, three-year cycle, designed for families committed to authentic Montessori from age three through kindergarten."
+  headline: "A calm Primary classroom at Saint Mark Episcopal."
+  subhead: "Our Primary classroom, led by an AMI-trained guide — a class of twelve, three-year cycle, designed for families committed to authentic Montessori from age three through kindergarten."
   photo: "/images/photos/primary-indoor-flags.webp"
   photoAlt: "A Montessori Primary classroom geography shelf with world flags and globes at Starling Montessori School on Capitol Hill"
   ctas:
@@ -42,8 +42,8 @@ blocks:
       - { name: "Art & Music", examples: ["Drawing, painting, modeling", "Singing, instruments, listening"] }
   - type: tuitionFraming
   - type: enrollCTA
-    eyebrow: "INAUGURAL CLASS · AUGUST 2026"
-    title: "Twelve seats. Reserve yours."
+    eyebrow: "NOW ENROLLING · JANUARY"
+    title: "Come see the classroom."
     primary: { label: "Reserve a tour", href: "/open-house", variant: "pearly" }
     secondary: { label: "Read the LP", href: "/lp/primary-2026", variant: "ghost" }
     previewImage: "/social/qr-primary-tour.png"
