@@ -985,7 +985,7 @@ export const SEED_POSTS: SocialPost[] = [
       ),
     ],
     caption:
-      "Exploring Teens & Tens!\n\nHow do children learn that 14 is made up of one ten and four units?\n\nIn the Montessori classroom, we introduce numbers through hands-on exploration, allowing children to physically build and discover mathematical relationships.\n\nUsing our Golden Beads and Teen Boards, children explore how quantities are formed, combining a group of ten with individual units to create numbers 11–19.\n\nAs they progress, children discover counting by tens: 10, 20, 30, 40, and beyond!\n\nThese experiences build an early understanding of place value, number patterns, and the decimal system.\n\nRather than simply memorizing numbers, children develop a meaningful understanding of how numbers work.\n\nFrom concrete experiences to abstract understanding, one bead at a time.",
+      "How do children learn that 14 is one ten and four units? They build it.\n\nWith our Golden Beads and Teen Boards, children combine a ten with units to make 11 through 19: an early, hands-on step toward place value.\n\nFrom concrete to abstract, one bead at a time.",
     hashtags: "#StarlingMontessori #MontessoriMath #GoldenBeads #CapitolHillDC #WashingtonDC",
     cta: "We'd love to show you the Primary Classroom in person. Book a tour through the link in our bio.",
     bioLink: "/open-house",
