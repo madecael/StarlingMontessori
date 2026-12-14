@@ -2,7 +2,8 @@
 import BrandWordmark from "./BrandWordmark.astro";
 import { getEntry } from "astro:content";
 interface Props {
-  ctaLabel: string;
+  /** Omit to show no header button (e.g. when nothing is bookable right now). */
+  ctaLabel?: string;
   ctaHref?: string;
   /** "modal" (default) opens the shared tour-booking dialog; "link" just follows ctaHref (e.g. to an in-page #anchor). */
   ctaTrigger?: "modal" | "link";
@@ -17,10 +18,10 @@ const phone = settings?.data.phone;
   </div>
   <div class="flex items-center gap-3.5 text-sm text-cetacean">
     <a href={`tel:${phone?.replace(/[^0-9+]/g, "")}`} class="hidden sm:inline" data-event="phone_click">📞 {phone}</a>
-    {ctaTrigger === "modal" ? (
+    {ctaLabel && (ctaTrigger === "modal" ? (
       <a href={ctaHref} class="btn btn-primary text-[13px] px-4 py-2" data-booking-trigger>{ctaLabel}</a>
     ) : (
       <a href={ctaHref} class="btn btn-primary text-[13px] px-4 py-2">{ctaLabel}</a>
-    )}
+    ))}
   </div>
 </header>

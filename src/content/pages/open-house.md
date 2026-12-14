@@ -15,18 +15,13 @@ blocks:
     fallbackBody: "We're configuring our scheduling system. In the meantime, please use the form below or email info@starlingmontessorischool.com to request a tour."
   - type: openHouseList
     eyebrow: "GROUP OPEN HOUSES"
-    title: "Or join a July open house."
-    intro: "Three open houses this July. Drop in anytime during the window to walk the classroom, meet Fabienne and other families, and see the prepared environment in person — no appointment needed."
-    sessions:
-      - date: "Sunday, July 12"
-        time: "1:00–5:00 p.m."
-        location: "Saint Mark Episcopal Church · 301 A St SE · Capitol Hill"
-      - date: "Saturday, July 18"
-        time: "9:00 a.m.–1:00 p.m."
-        location: "Saint Mark Episcopal Church · 301 A St SE · Capitol Hill"
-      - date: "Sunday, July 19"
-        time: "1:00–5:00 p.m."
-        location: "Saint Mark Episcopal Church · 301 A St SE · Capitol Hill"
+    title: "Stay tuned for our next open house."
+    intro: "Open houses are a gentle way to walk the classroom with your child, meet other families, and see the prepared environment in person. We'll share new dates here once they're set."
+    # No open house scheduled right now. When new dates are set, add sessions here
+    # and re-add the RSVP section on /lp/open-house-july-2026: each card's RSVP
+    # button links to it (#rsvp).
+    sessions: []
+    emptyMessage: "In the meantime, a private tour is a lovely way to see the classroom — choose a time above."
   - type: processTimeline
     eyebrow: "WHAT TO EXPECT"
     title: "From request to first day."

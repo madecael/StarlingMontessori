@@ -12,10 +12,13 @@ interface Props {
   ctas: CTA[];
   scarcity?: { label?: string; opens: string; seats: string; reserved?: string };
   sessions?: { date: string; time: string }[];
+  sessionsLabel?: string;
+  sessionsNote?: { title: string; body?: string };
   sessionsLocation?: string;
   alt?: string;
 }
-const { eyebrow, headline, headlineHighlight, subhead, photo, location, ctas, scarcity, sessions, sessionsLocation, alt } = Astro.props;
+const { eyebrow, headline, headlineHighlight, subhead, photo, location, ctas, scarcity, sessions, sessionsLabel = "OPEN HOUSE DATES", sessionsNote, sessionsLocation, alt } = Astro.props;
+const hasSessions = !!sessions && sessions.length > 0;
 
 const variantClass = (v: CTA["variant"]) => v === "primary" ? "btn-primary" : v === "pearly" ? "btn-pearly" : v === "outline" ? "btn-outline" : "btn-ghost";
 const heroImage = await getImageMeta(photo);
@@ -44,22 +47,31 @@ const heroImage = await getImageMeta(photo);
         )}
       </div>
     )}
-    {sessions && sessions.length > 0 && (
+    {(hasSessions || sessionsNote) && (
       <div class="mt-6 px-5 py-3.5 bg-white rounded-2xl border border-cetacean/10 max-w-md">
-        <div class="text-[11px] tracking-eyebrow text-cetacean-70 mb-2">JULY OPEN HOUSE DATES</div>
-        <ul class="space-y-1">
-          {sessions.map((s) => (
-            <li class="text-sm font-semibold text-cetacean">{s.date} · {s.time}</li>
-          ))}
-        </ul>
+        <div class="text-[11px] tracking-eyebrow text-cetacean-70 mb-2">{sessionsLabel}</div>
+        {hasSessions ? (
+          <ul class="space-y-1">
+            {sessions!.map((s) => (
+              <li class="text-sm font-semibold text-cetacean">{s.date} · {s.time}</li>
+            ))}
+          </ul>
+        ) : sessionsNote && (
+          <div data-sessions-note>
+            <div class="text-base font-semibold text-cetacean">{sessionsNote.title}</div>
+            {sessionsNote.body && <p class="text-sm text-cetacean-70 mt-1 leading-relaxed">{sessionsNote.body}</p>}
+          </div>
+        )}
         {sessionsLocation && <div class="text-xs text-cetacean-70 mt-2">{sessionsLocation}</div>}
       </div>
     )}
-    <div class="flex gap-3 mt-6 flex-wrap">
-      {ctas.map((c) => (
-        <a href={c.href} class={`btn ${variantClass(c.variant)}`} data-event={`hero_cta_${c.variant}`}>{c.label}</a>
-      ))}
-    </div>
+    {ctas.length > 0 && (
+      <div class="flex gap-3 mt-6 flex-wrap">
+        {ctas.map((c) => (
+          <a href={c.href} class={`btn ${variantClass(c.variant)}`} data-event={`hero_cta_${c.variant}`}>{c.label}</a>
+        ))}
+      </div>
+    )}
     <div class="text-sm text-cetacean-70 mt-5">📍 {location}</div>
   </div>
   <div class="relative h-[380px] lg:h-[420px]">

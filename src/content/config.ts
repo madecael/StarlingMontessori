@@ -52,8 +52,11 @@ const landing = defineCollection({
     heroPhoto: imagePath,
     heroAlt: z.string().optional(),
     heroLocation: z.string(),
-    heroCTAs: z.array(cta).min(1).max(2),
+    heroCTAs: z.array(cta).max(2).default([]),
     sessions: z.array(z.object({ date: z.string(), time: z.string() })).optional(),
+    sessionsLabel: z.string().optional(),
+    // Shown in the hero dates box when there are no sessions to list.
+    sessionsNote: z.object({ title: z.string(), body: z.string().optional() }).optional(),
     sessionsLocation: z.string().optional(),
     blocks: z.array(
       z.discriminatedUnion("type", [
@@ -315,6 +318,7 @@ const pages = defineCollection({
           title: z.string(),
           intro: z.string().optional(),
           sessions: z.array(z.object({ date: z.string(), time: z.string(), location: z.string(), spotsLeft: z.number().optional() })),
+          emptyMessage: z.string().optional(),
         }),
         z.object({
           type: z.literal("faqAccordion"),

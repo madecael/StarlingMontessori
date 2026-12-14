@@ -8,7 +8,7 @@ const lp = await getEntry("landing", "open-house-july-2026");
 if (!lp) throw new Error("LP content missing");
 const d = lp.data;
 ---
-<LPLayout title={d.title} description={d.description} ctaLabel="RSVP — it's free" ctaHref="#rsvp" ctaTrigger="link" locationLine="301 A St SE, Washington, DC 20003">
+<LPLayout title={d.title} description={d.description} locationLine="301 A St SE, Washington, DC 20003">
   <ObjectionHero
     eyebrow={d.eyebrow}
     headline={d.heroHeadline}
@@ -19,6 +19,8 @@ const d = lp.data;
     location={d.heroLocation}
     ctas={d.heroCTAs}
     sessions={d.sessions}
+    sessionsLabel={d.sessionsLabel}
+    sessionsNote={d.sessionsNote}
     sessionsLocation={d.sessionsLocation}
   />
   {d.blocks.map((b) => <BlockRenderer block={b} />)}
