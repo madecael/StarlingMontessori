@@ -2,7 +2,10 @@ import { test, expect } from "@playwright/test";
 
 test("LP D&M renders Primary 2026 critical content", async ({ page }) => {
   await page.goto("/lp/primary-2026");
-  await expect(page.locator("h1")).toContainText("a new Primary classroom on Capitol Hill");
+  // Spans the highlight <span>, so it also guards against "Capitol Hill , Washington".
+  await expect(page.locator("h1")).toHaveText(
+    "Starling Montessori School — a new Primary classroom on Capitol Hill, Washington DC.",
+  );
 
   // Hero scarcity box ("ENROLLING" / "For January").
   const hero = page.locator("section").filter({ has: page.locator("h1") });

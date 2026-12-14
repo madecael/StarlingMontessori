@@ -29,11 +29,8 @@ const heroImage = await getImageMeta(photo);
         const idx = headline.indexOf(headlineHighlight);
         if (idx === -1) return headline;
         return (
-          <>
-            {headline.slice(0, idx)}
-            <span class="marker-pearly">{headlineHighlight}</span>
-            {headline.slice(idx + headlineHighlight.length)}
-          </>
+          // Keep these adjacent: a line break here renders as a space ("Hill , DC").
+          <>{headline.slice(0, idx)}<span class="marker-pearly">{headlineHighlight}</span>{headline.slice(idx + headlineHighlight.length)}</>
         );
       })()}
     </h1>
