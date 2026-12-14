@@ -1,4 +1,6 @@
-import { defineCollection, z } from "astro:content";
+import { defineCollection } from "astro:content";
+import { glob } from "astro/loaders";
+import { z } from "astro/zod";
 
 const imagePath = z
   .string()
@@ -11,7 +13,7 @@ const cta = z.object({
 });
 
 const settings = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/settings" }),
   schema: z.object({
     schoolName: z.string(),
     phone: z.string(),
@@ -40,7 +42,7 @@ const settings = defineCollection({
 });
 
 const landing = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/landing" }),
   schema: z.object({
     title: z.string(),
     description: z.string(),
@@ -165,11 +167,18 @@ const landing = defineCollection({
 });
 
 const pages = defineCollection({
-  type: "content",
+  loader: glob({
+    pattern: "**/*.md",
+    base: "./src/content/pages",
+    generateId: ({ entry, data }) =>
+      typeof data.slug === "string" && data.slug
+        ? data.slug
+        : entry.replace(/\.md$/, ""),
+  }),
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    slug: z.string().optional(),  // for sitemap + canonicals (Astro reserves `slug` from frontmatter)
+    slug: z.string().optional(),
     hero: z
       .object({
         eyebrow: z.string().optional(),
