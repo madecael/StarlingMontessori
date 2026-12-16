@@ -1,5 +1,6 @@
 ---
 import { getImageMeta } from "../../lib/image-meta";
+import { getEntry } from "astro:content";
 
 interface CTA { label: string; href: string; variant: "primary" | "pearly" | "outline" | "ghost"; }
 interface Props {
@@ -22,11 +23,14 @@ const hasSessions = !!sessions && sessions.length > 0;
 
 const variantClass = (v: CTA["variant"]) => v === "primary" ? "btn-primary" : v === "pearly" ? "btn-pearly" : v === "outline" ? "btn-outline" : "btn-ghost";
 const heroImage = await getImageMeta(photo);
+const settings = await getEntry("settings", "site");
+const phone = settings?.data.phone;
+const tel = phone ? `tel:${phone.replace(/[^0-9+]/g, "")}` : undefined;
 ---
-<section class="px-8 lg:px-12 py-12 lg:py-16 grid lg:grid-cols-[1.1fr_1fr] gap-12 items-center max-w-[1240px] mx-auto">
+<section class="px-5 sm:px-8 lg:px-12 pt-6 pb-12 sm:py-12 lg:py-16 grid lg:grid-cols-[1.1fr_1fr] gap-10 lg:gap-12 items-center max-w-[1240px] mx-auto">
   <div>
     <div class="eyebrow">{eyebrow}</div>
-    <h1 class="text-4xl md:text-5xl lg:text-[44px] leading-[1.05] font-light text-cetacean mt-4 tracking-tightest">
+    <h1 class="text-[30px] sm:text-4xl md:text-5xl lg:text-[44px] leading-[1.08] font-light text-cetacean mt-3 sm:mt-4 tracking-tightest">
       {(() => {
         if (!headlineHighlight) return headline;
         const idx = headline.indexOf(headlineHighlight);
@@ -37,7 +41,7 @@ const heroImage = await getImageMeta(photo);
         );
       })()}
     </h1>
-    <p class="text-lg text-cetacean-70 mt-5 leading-relaxed max-w-xl">{subhead}</p>
+    <p class="text-base sm:text-lg text-cetacean-70 mt-4 sm:mt-5 leading-relaxed max-w-xl">{subhead}</p>
     {scarcity && (
       <div class="flex gap-6 mt-6 px-5 py-3.5 bg-white rounded-2xl border border-cetacean/10 max-w-md">
         <div><div class="text-[11px] tracking-eyebrow text-cetacean-70">{scarcity.label ?? "OPENS"}</div><div class="text-lg font-semibold text-cetacean">{scarcity.opens}</div></div>
@@ -72,9 +76,14 @@ const heroImage = await getImageMeta(photo);
         ))}
       </div>
     )}
+    {tel && (
+      <div class="text-sm text-cetacean mt-4">
+        Or call us: <a href={tel} class="font-semibold underline underline-offset-2" data-event="phone_click">{phone}</a>
+      </div>
+    )}
     <div class="text-sm text-cetacean-70 mt-5">📍 {location}</div>
   </div>
-  <div class="relative h-[380px] lg:h-[420px]">
+  <div class="relative h-[300px] sm:h-[380px] lg:h-[420px]">
     <div class="absolute -top-2.5 -right-2.5 w-36 h-36 bg-sky rounded-arch-top z-0"></div>
     <div class="absolute -bottom-5 -left-5 w-24 h-12 bg-pearly opacity-70 rounded-b-pill z-0"></div>
     <img
