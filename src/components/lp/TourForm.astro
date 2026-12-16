@@ -4,7 +4,7 @@ interface Props {
   eyebrow: string;
   title: string;
   subtitle: string;
-  extraFields?: ("relocating" | "currentMontessori")[];
+  extraFields?: ("relocating" | "currentMontessori" | "program")[];
   submitLabel?: string;
 }
 const { eyebrow, title, subtitle, extraFields = [], submitLabel = "Send request" } = Astro.props;
@@ -30,6 +30,16 @@ const booking = isPrimary ? settings?.data.bookingUrlPrimary : settings?.data.bo
     <form id="tour-form" method="POST" action="/api/tour-request" class="bg-seashell text-cetacean rounded-3xl p-7" novalidate>
       <input type="text" name="company" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        {extraFields.includes("program") && (
+          <label class="block sm:col-span-2">
+            <span class="text-[11px] tracking-eyebrow font-semibold mb-1.5 block">WHICH PROGRAM?</span>
+            <select required name="program" class="w-full px-3 py-2.5 rounded-xl border border-cetacean/20 bg-white text-sm">
+              <option value="toddler">Toddler Community (24–36 months)</option>
+              <option value="primary">Primary: pre-K and kindergarten (ages 3–6)</option>
+              <option value="unsure">Not sure yet</option>
+            </select>
+          </label>
+        )}
         <label class="block">
           <span class="text-[11px] tracking-eyebrow font-semibold mb-1.5 block">PARENT NAME</span>
           <input required name="parentName" type="text" class="w-full px-3 py-2.5 rounded-xl border border-cetacean/20 bg-white text-sm" />
@@ -91,7 +101,9 @@ const booking = isPrimary ? settings?.data.bookingUrlPrimary : settings?.data.bo
         });
         if (!res.ok) throw new Error("submit failed");
         const page = (data as any).page || location.pathname.replace(/^\/lp\//, "").replace(/\/$/, "");
-        const target = page.includes("primary") ? "/confirmation-primary-tour" : "/confirmation-toddler-tour";
+        const program = (data as any).program as string | undefined;
+        const isPrimaryLead = program ? program === "primary" : page.includes("primary");
+        const target = isPrimaryLead ? "/confirmation-primary-tour" : "/confirmation-toddler-tour";
         status.textContent = "Sending you to confirmation…";
         status.style.color = "var(--cetacean,#0C163D)";
         form.reset();

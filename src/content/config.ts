@@ -44,7 +44,7 @@ const landing = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    persona: z.enum(["sarah", "davidmaya"]),
+    persona: z.enum(["sarah", "davidmaya", "general"]),
     eyebrow: z.string(),
     heroHeadline: z.string(),
     heroHeadlineHighlight: z.string().optional(),
@@ -130,7 +130,7 @@ const landing = defineCollection({
           eyebrow: z.string(),
           title: z.string(),
           subtitle: z.string(),
-          extraFields: z.array(z.enum(["relocating", "currentMontessori"])).default([]),
+          extraFields: z.array(z.enum(["relocating", "currentMontessori", "program"])).default([]),
           submitLabel: z.string().default("Send request"),
         }),
         z.object({
