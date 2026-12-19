@@ -1024,7 +1024,7 @@ export const SEED_POSTS: SocialPost[] = [
       ),
     ],
     caption:
-      "And just like that, our fall semester comes to a close.\n\nOn Friday our whole Starling community came together for our Annual Winter Party. Families and loved ones filled the classroom, and the children showed them some of their favorite work.\n\nThis semester was a special one: the very first in our Primary Classroom. Since August, we've watched these children settle in, find their rhythm, and grow in ways big and small.\n\nThank you for sharing your children with us. Wishing every family a restful, joyful Winter Break. We'll see you on January 5.",
+      "And just like that, our fall semester comes to a close.\n\nThis week our whole Starling community came together for our Annual Winter Party. Families and loved ones filled the classroom, and the children showed them some of their favorite work.\n\nThis semester was a special one: the very first in our Primary Classroom. Since August, we've watched these children settle in, find their rhythm, and grow in ways big and small.\n\nThank you for sharing your children with us. Wishing every family a restful, joyful Winter Break. We'll see you on January 5.",
     hashtags:
       "#StarlingMontessori #StarlingFamily #MontessoriCommunity #CapitolHillDC #WashingtonDC",
     cta: "",
