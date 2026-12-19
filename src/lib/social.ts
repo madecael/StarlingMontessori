@@ -1012,7 +1012,7 @@ export const SEED_POSTS: SocialPost[] = [
       ),
       img(
         "winter-party-2.png",
-        "A Primary child builds a tree shape on the floor from the red rods and brown stair while families watch. Caption: A tree of red rods.",
+        "A Primary child builds a tree shape on the floor from the red rods and brown stair while families watch. Caption: Building a tree, Montessori style.",
       ),
       img(
         "winter-party-3.png",
