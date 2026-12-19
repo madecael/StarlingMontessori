@@ -996,6 +996,46 @@ export const SEED_POSTS: SocialPost[] = [
     createdAt: "2026-12-09T12:00:00.000Z",
     updatedAt: "2026-12-09T12:00:00.000Z",
   },
+
+  // ── COMMUNITY · END OF SEMESTER / WINTER PARTY ────────────────────────────
+  {
+    id: "winter-party-2026",
+    date: "2026-12-19",
+    title: "Carousel — End of semester (Winter Party)",
+    format: "carousel",
+    pillar: "Community · Holiday",
+    channel: "Instagram Carousel",
+    images: [
+      img(
+        "winter-party-1.png",
+        "A mother reads a picture book with her toddler on her lap at the Starling Winter Party. Caption: Together, before the break. Families and loved ones joined us for our Annual Winter Party.",
+      ),
+      img(
+        "winter-party-2.png",
+        "A Primary child builds a tree shape on the floor from the red rods and brown stair while families watch. Caption: A tree of red rods.",
+      ),
+      img(
+        "winter-party-3.png",
+        "An adult and a child decorate a yellow felt picture frame at a craft table. Caption: Something to take home.",
+      ),
+      img(
+        "winter-party-4.png",
+        "The Starling team in navy Starling tops in front of a wreath and holiday backdrop. Caption: Thank you, Starling families. From all of us, a restful Winter Break. See you on January 5.",
+      ),
+    ],
+    caption:
+      "And just like that, our fall semester comes to a close.\n\nOn Friday our whole Starling community came together for our Annual Winter Party. Families and loved ones filled the classroom, and the children showed them some of their favorite work.\n\nThis semester was a special one: the very first in our Primary Classroom. Since August, we've watched these children settle in, find their rhythm, and grow in ways big and small.\n\nThank you for sharing your children with us. Wishing every family a restful, joyful Winter Break. We'll see you on January 5.",
+    hashtags:
+      "#StarlingMontessori #StarlingFamily #MontessoriCommunity #CapitolHillDC #WashingtonDC",
+    cta: "",
+    bioLink: "/",
+    notes:
+      "Gratitude post, no CTA by design. Slide 2 is cropped from a WhatsApp video frame (low-res, sticker and text cropped out): if the original photo turns up, replace social-templates/assets/photos/winter-party-tree.webp and re-render winter-party-2. The sticker videos suit Stories. Confirm photo permission for the toddler on slide 1 before posting.",
+    locked: false,
+    status: "draft",
+    createdAt: "2026-12-19T12:00:00.000Z",
+    updatedAt: "2026-12-19T12:00:00.000Z",
+  },
 ];
 
 // Sort: dated posts ascending by date, backlog (date null) last. Ties broken by
