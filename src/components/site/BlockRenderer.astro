@@ -21,6 +21,7 @@ import BookingEmbed from "./BookingEmbed.astro";
 import Testimonials from "./Testimonials.astro";
 import GoogleReviews from "./GoogleReviews.astro";
 import Openings from "./Openings.astro";
+import TeamPhotos from "./TeamPhotos.astro";
 
 interface Props { block: any; }
 const { block } = Astro.props;
@@ -30,6 +31,7 @@ const { block } = Astro.props;
 {block.type === "quote" && <Quote quote={block.quote} attribution={block.attribution} />}
 {block.type === "founderApproach" && <FounderApproach eyebrow={block.eyebrow} title={block.title} paragraphs={block.paragraphs} photo={block.photo} photoAlt={block.photoAlt} cta={block.cta} />}
 {block.type === "photoStrip" && <PhotoStrip photos={block.photos} />}
+{block.type === "teamPhotos" && <TeamPhotos eyebrow={block.eyebrow} title={block.title} intro={block.intro} photos={block.photos} />}
 {block.type === "videoTour" && <VideoTour eyebrow={block.eyebrow} title={block.title} body={block.body} videos={block.videos} cta={block.cta} />}
 {block.type === "enrollCTA" && <EnrollCTA eyebrow={block.eyebrow} title={block.title} body={block.body} primary={block.primary} secondary={block.secondary} previewImage={block.previewImage} previewAlt={block.previewAlt} previewLabel={block.previewLabel} previewCaption={block.previewCaption} />}
 {block.type === "dailyRhythm" && <DailyRhythm eyebrow={block.eyebrow} title={block.title} steps={block.steps} />}

@@ -45,14 +45,14 @@ blocks:
       - { label: "Orientation", period: "Before day one", final: false }
       - { label: "First day", period: "Jan 2027", final: true }
   - type: spaceShowcase
-    eyebrow: "THE NEW SPACE"
+    eyebrow: "THE CLASSROOM"
     title: "Saint Mark Episcopal Church."
     body: "A classroom in the heart of Capitol Hill, designed for children ages 3 to 6 — stone walls, soft carpet, bright lighting, and a calm, prepared environment. A kitchenette, a separate nap room, and a children's bathroom. Garden access for picnics, with outdoor play at our Toddler Community's playground or a nearby Capitol Hill park. Decorated with diverse art and plants, the space is made to feel comforting and welcoming."
     imageSlots:
-      - "/images/photos/reading-group.webp"
-      - "/images/photos/kids-working-shapes.webp"
-      - "/images/photos/garden-walk.webp"
-    disclosure: "Photos shown are from our Toddler classroom — they reflect the kind of work and atmosphere your child will experience. New photos of our Primary classroom at Saint Mark are coming soon."
+      - "/images/photos/primary-room-globes.webp"
+      - "/images/photos/primary-room-practical-life.webp"
+      - "/images/photos/primary-room-metal-insets.webp"
+    disclosure: "Photos from our Primary Classroom at Saint Mark Episcopal."
   - type: comparisonTable
     eyebrow: "SO YOU CAN DECIDE"
     title: "Comparing your Primary options on Capitol Hill."
@@ -65,8 +65,18 @@ blocks:
   - type: founderCard
     eyebrow: "FOUNDER"
     quote: "The Primary years are when Montessori does its deepest work."
-    attribution: "— Fabienne Deaton, Founder. AMI Diploma in Primary (2.5–6) and AMI Diploma in Elementary (6–12). M.Ed. in Montessori Education. Master's in International Education. The Primary classroom is led by an AMI-trained guide on our team."
+    attribution: "— Fabienne Deaton, Founder. AMI Diploma in Primary (2.5–6) and AMI Diploma in Elementary (6–12). M.Ed. in Montessori Education. Master's in International Education. Our Primary Classroom is led by Mrs. Sarah, our AMI-trained lead guide."
     photo: "/images/photos/founder-portrait.webp"
+  - type: teamPhotos
+    eyebrow: "MEET YOUR GUIDES"
+    title: "Your child's guides."
+    intro: "Our Primary Classroom is led by Mrs. Sarah, our AMI-trained lead guide, with Ms. Lili alongside her."
+    photos:
+      - photo: "/images/photos/staff-primary-team.webp"
+        alt: "Mrs. Sarah and Ms. Lili, Starling's Primary team, smiling side by side in a classroom with a brick wall and wooden Montessori shelves"
+        label: "PRIMARY CLASSROOM"
+        caption: "Our Primary team"
+        names: "Mrs. Sarah, AMI-trained lead guide · Ms. Lili"
   - type: tuitionFraming
   - type: tourForm
     eyebrow: "RESERVE A TOUR"

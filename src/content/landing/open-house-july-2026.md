@@ -1,42 +1,34 @@
 ---
-title: "Primary Open House July 2026 — Starling Montessori School, Capitol Hill"
-description: "Join us for an open house at our new Primary classroom, opening August 2026 on Capitol Hill. Meet Fabienne, tour the space, and see the prepared environment for children ages 3 to 6."
+title: "Primary Open Houses — Starling Montessori School, Capitol Hill"
+description: "Our July 2026 open houses have passed — stay tuned for future dates. Our Primary Classroom for children ages 3 to 6 is now enrolling at Saint Mark Episcopal on Capitol Hill. Schedule a private tour."
 persona: davidmaya
-eyebrow: "PRIMARY OPEN HOUSE · JULY 2026"
-heroHeadline: "Open House — Starling Montessori School, Capitol Hill"
-heroSubhead: "Come meet our founder, Fabienne, walk through our new Primary classroom, and bring your child along — for children ages 3 to 6. Just a visit, nothing more."
+eyebrow: "PRIMARY OPEN HOUSE · JULY 2026 · NOW PAST"
+heroHeadline: "Our July open houses have passed. More are on the way."
+heroHeadlineHighlight: "More are on the way."
+heroSubhead: "Thank you to every family who came to walk the Primary classroom with us. Stay tuned for future open houses — we'll share new dates on our Visit page and on Instagram at @starlingmontessori. In the meantime, our Primary Classroom is now enrolling, and we'd love to show you the room on a private tour."
 heroPhoto: "/images/photos/primary-indoor-flags.webp"
 heroAlt: "A Montessori Primary classroom geography shelf with world flags and globes at Starling Montessori School on Capitol Hill"
 heroLocation: "Saint Mark Episcopal Church · 301 A St SE · Washington, DC 20003"
 heroCTAs:
-  - { label: "RSVP — it's free", href: "#rsvp", variant: "pearly" }
-sessions:
-  - { date: "Sunday, July 12", time: "1:00–5:00 p.m." }
-  - { date: "Saturday, July 18", time: "9:00 a.m.–1:00 p.m." }
-  - { date: "Sunday, July 19", time: "1:00–5:00 p.m." }
-sessionsLocation: "Saint Mark Episcopal Church · 301 A St SE · Washington, DC 20003"
+  - { label: "Schedule a private tour →", href: "/lp/primary-2026#tour", variant: "pearly" }
+  - { label: "Follow @starlingmontessori", href: "https://www.instagram.com/starlingmontessori/", variant: "outline" }
 blocks:
   - type: trustStrip
     items:
-      - "Meet Fabienne in person"
-      - "See the new Primary classroom"
-      - "No appointment needed"
+      - "Primary Classroom now enrolling"
+      - "Private tours by appointment"
+      - "Ages 3 to 6 at Saint Mark Episcopal"
   - type: founderCard
     eyebrow: "FOUNDER"
     quote: "Come see the room for yourself — that's the whole idea."
     attribution: "— Fabienne Deaton, Founder. AMI Diploma in Primary (2.5–6) and AMI Diploma in Elementary (6–12). M.Ed. in Montessori Education. Master's in International Education."
     photo: "/images/photos/founder-portrait.webp"
-  - type: calendlyBooking
-    eyebrow: "RSVP"
-    title: "Save your spot."
-    subtitle: "Drop in during any of the three windows above to see the new Primary classroom — RSVP just helps us know how many families to expect."
   - type: faqAccordion
     eyebrow: "QUESTIONS FAMILIES ASK"
-    title: "Before you come."
+    title: "Until the next open house."
     questions:
-      - { q: "Do I need to RSVP?", a: "It's not required — you're welcome to drop in during any of the three windows — but RSVPing helps us know how many families to expect." }
-      - { q: "What ages is this open house for?", a: "This open house is for children ages 3 to 6 who will be ready for our Primary Classroom, opening August 2026." }
-      - { q: "What should we expect?", a: "A relaxed, unhurried visit — walk the new Primary classroom, meet Fabienne and a few other families, and see the materials children work with each day." }
-      - { q: "Can I bring my child?", a: "Yes — please do. Seeing how your child responds to the room is often the most useful part of the visit." }
-      - { q: "What if none of these three dates work for us?", a: "We also offer private Primary tours by appointment — reach out any time to schedule one." }
+      - { q: "When is the next open house?", a: "Dates are TBD — we'll share them as soon as they're set. Stay tuned to our Visit page and to Instagram at @starlingmontessori." }
+      - { q: "Can we still see the classroom?", a: "Yes — we'd love that. Private tours of our Primary Classroom at Saint Mark Episcopal are available by appointment, led by Fabienne or one of our Primary guides. A virtual option is available if you're relocating." }
+      - { q: "Is the Primary Classroom enrolling?", a: "Yes. Our Primary Classroom, for children ages 3 to 6, is now enrolling." }
+      - { q: "Can I bring my child on a tour?", a: "Yes — please do. Seeing how your child responds to the room is often the most useful part of the visit." }
 ---

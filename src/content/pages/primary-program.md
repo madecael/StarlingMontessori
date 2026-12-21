@@ -10,7 +10,7 @@ hero:
   photoAlt: "A Montessori Primary classroom geography shelf with world flags and globes at Starling Montessori School on Capitol Hill"
   ctas:
     - { label: "Reserve a tour →", href: "/open-house", variant: "primary" }
-    - { label: "Visit the LP →", href: "/lp/primary-2026", variant: "outline" }
+    - { label: "Transferring or relocating? →", href: "/lp/primary-2026", variant: "outline" }
 blocks:
   - type: threeYearCycle
     eyebrow: "THE THREE-YEAR CYCLE"
@@ -20,6 +20,16 @@ blocks:
       - { age: "Year 1 · Age 3", label: "Discovering the environment", body: "Children meet the materials, build independence in practical life, and develop the foundations of order and concentration." }
       - { age: "Year 2 · Age 4", label: "Mastery and language", body: "Reading and writing emerge. Children dive deep into mathematics with concrete materials. Geography, botany, and zoology open up." }
       - { age: "Year 3 · Age 5 (kindergarten)", label: "Synthesis & leadership", body: "The kindergarten year is when Montessori does its deepest work. Children consolidate, teach, and become natural leaders in the classroom." }
+  - type: teamPhotos
+    eyebrow: "MEET YOUR GUIDES"
+    title: "Your child's guides."
+    intro: "Our Primary Classroom is led by Mrs. Sarah, our AMI-trained lead guide, with Ms. Lili alongside her."
+    photos:
+      - photo: "/images/photos/staff-primary-team.webp"
+        alt: "Mrs. Sarah and Ms. Lili, Starling's Primary team, smiling side by side in a classroom with a brick wall and wooden Montessori shelves"
+        label: "PRIMARY CLASSROOM"
+        caption: "Our Primary team"
+        names: "Mrs. Sarah, AMI-trained lead guide · Ms. Lili"
   - type: dailyRhythm
     eyebrow: "DAILY RHYTHM"
     title: "A typical day in the Primary Classroom."
@@ -45,7 +55,7 @@ blocks:
     eyebrow: "NOW ENROLLING · JANUARY"
     title: "Come see the classroom."
     primary: { label: "Reserve a tour", href: "/open-house", variant: "pearly" }
-    secondary: { label: "Read the LP", href: "/lp/primary-2026", variant: "ghost" }
+    secondary: { label: "Relocating? Request a virtual tour", href: "/lp/primary-2026#tour", variant: "ghost" }
     previewImage: "/social/qr-primary-tour.png"
     previewAlt: "QR code linking to Starling's Calendly page to schedule a Primary tour"
     previewLabel: "Scan to reserve"

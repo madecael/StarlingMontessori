@@ -7,7 +7,11 @@ const { eyebrow, title, intro, sessions } = Astro.props;
   <h2 class="text-3xl lg:text-4xl font-light text-cetacean mt-2 mb-3 tracking-tightest">{title}</h2>
   {intro && <p class="text-base text-cetacean-70 mb-7 max-w-2xl leading-relaxed">{intro}</p>}
   {sessions.length === 0 ? (
-    <div class="bg-white rounded-2xl p-7 text-cetacean-70">No upcoming sessions are listed at the moment. Get in touch to schedule a private tour.</div>
+    <div class="bg-white rounded-2xl p-7 max-w-2xl">
+      <div class="text-[11px] uppercase tracking-eyebrow font-semibold text-pearly-deep">Next open house</div>
+      <div class="text-xl font-light text-cetacean mt-1">Dates TBD</div>
+      <p class="text-sm text-cetacean-70 mt-2 leading-relaxed">We'll post them here as soon as they're set. In the meantime, private tours are available — pick a time above.</p>
+    </div>
   ) : (
     <ul class="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
       {sessions.map((s) => (

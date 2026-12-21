@@ -10,7 +10,7 @@ hero:
   photoAlt: "Three Starling toddlers sitting together on a bench at the school's red front door on Capitol Hill"
   ctas:
     - { label: "Schedule a tour →", href: "/open-house", variant: "primary" }
-    - { label: "Visit the LP →", href: "/lp/toddler-capitol-hill", variant: "outline" }
+    - { label: "Why families choose Starling →", href: "/lp/toddler-capitol-hill", variant: "outline" }
 blocks:
   - type: dailyRhythm
     eyebrow: "DAILY RHYTHM"

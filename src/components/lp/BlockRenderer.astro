@@ -14,6 +14,7 @@ import TourForm from "./TourForm.astro";
 import FAQAccordion from "./FAQAccordion.astro";
 import Testimonials from "../site/Testimonials.astro";
 import GoogleReviews from "../site/GoogleReviews.astro";
+import TeamPhotos from "../site/TeamPhotos.astro";
 
 interface Props { block: any; }
 const { block } = Astro.props;
@@ -27,6 +28,7 @@ const { block } = Astro.props;
 {block.type === "spaceShowcase" && <SpaceShowcase eyebrow={block.eyebrow} title={block.title} body={block.body} imageSlots={block.imageSlots} disclosure={block.disclosure} />}
 {block.type === "founderCard" && <FounderCard eyebrow={block.eyebrow} quote={block.quote} attribution={block.attribution} photo={block.photo} />}
 {block.type === "photoStrip" && <PhotoStrip photos={block.photos} />}
+{block.type === "teamPhotos" && <TeamPhotos eyebrow={block.eyebrow} title={block.title} intro={block.intro} photos={block.photos} />}
 {block.type === "tuitionFraming" && <TuitionFraming />}
 {block.type === "calendlyBooking" && <CalendlyBooking eyebrow={block.eyebrow} title={block.title} subtitle={block.subtitle} fallbackTitle={block.fallbackTitle} fallbackBody={block.fallbackBody} />}
 {block.type === "tourForm" && <TourForm eyebrow={block.eyebrow} title={block.title} subtitle={block.subtitle} extraFields={block.extraFields} submitLabel={block.submitLabel} />}

@@ -75,7 +75,7 @@ blocks:
   - type: enrollCTA
     eyebrow: "ENROLLING NOW"
     title: "Come visit. We'd love to meet your family."
-    body: "Sign up for an information session or book a private tour."
+    body: "Book a private tour — 30 minutes, in person, with Fabienne or one of our guides."
     primary: { label: "Schedule a tour", href: "/open-house", variant: "pearly" }
     secondary: { label: "info@starlingmontessorischool.com", href: "mailto:info@starlingmontessorischool.com", variant: "ghost" }
     previewImage: "/social/qr-open-house-page.png"

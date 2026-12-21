@@ -25,23 +25,36 @@ blocks:
       - "If you've worked in a Montessori classroom and know what a three-hour work cycle feels like, we'd especially love to hear from you."
     photo: "/images/photos/classroom-stained-glass.webp"
     photoAlt: "The Starling Toddler classroom — wooden Montessori shelves, child-sized furniture, and warm natural light through stained glass"
+  - type: teamPhotos
+    eyebrow: "MEET THE TEAM"
+    title: "The people you'd work alongside."
+    photos:
+      - photo: "/images/photos/staff-primary-team.webp"
+        alt: "Mrs. Sarah and Ms. Lili, Starling's Primary team, smiling side by side in a classroom with a brick wall and wooden Montessori shelves"
+        label: "PRIMARY CLASSROOM"
+        caption: "Our Primary team"
+        names: "Mrs. Sarah & Ms. Lili"
+      - photo: "/images/photos/staff-toddler-team.webp"
+        alt: "Two members of Starling's Toddler team in navy Starling shirts, smiling together in the school kitchen"
+        label: "TODDLER COMMUNITY"
+        caption: "Part of our Toddler team"
   - type: openings
     eyebrow: "CURRENT OPENINGS"
     title: "Roles we're hiring for."
-    intro: "We hire seasonally — usually in spring for the following school year. If you don't see a role that fits but Starling resonates, send us your resume anyway."
+    intro: "We're hiring now for the roles below. If you don't see a role that fits but Starling resonates, send us your resume anyway."
     fallbackTitle: "We're not actively hiring right now."
     fallbackBody: "If Starling resonates with you, we'd love to keep your name on file. Send us a note with your resume — we hire seasonally and stay in touch with people whose values align with ours."
     positions:
       - title: "Lead Toddler Teacher"
         type: "Full-time"
-        summary: "Lead our Toddler Community classroom (ages 16–36 months) on Capitol Hill — small group, 1:4 ratio, alongside an experienced assistant."
+        immediate: true
+        summary: "Lead our Toddler Community classroom (ages 24–36 months) on Capitol Hill — small group, 1:4 ratio, alongside an experienced assistant."
         qualifications:
           - { label: "AMS — American Montessori Society", href: "https://jobs.amshq.org/job/dvemgc/lead-toddler-classroom-teacher/washington/dc/united-states" }
           - { label: "AMI — Association Montessori Internationale", href: "https://montessori-ami.org/training-programmes/job-openings/starling-montessori-school-washington-dc" }
       - title: "Toddler Classroom Assistant"
         type: "Full-time or part-time"
-        immediate: true
-        summary: "Work alongside the lead guide in our Toddler Community (ages 16–36 months) on Capitol Hill — a small group at a 1:4 ratio."
+        summary: "Work alongside the lead guide in our Toddler Community (ages 24–36 months) on Capitol Hill — a small group at a 1:4 ratio."
         qualifications:
           - { label: "Indeed — view and apply", href: "https://www.indeed.com/viewjob?jk=930bb20f6edf6434" }
           - { label: "AMS — American Montessori Society", href: "https://jobs.amshq.org/job/jen4rt/classroom-assistants/washington/district-of-columbia/united-states" }

@@ -4,6 +4,26 @@ const imagePath = z
   .string()
   .regex(/^\/images\//, "image path must start with /images/");
 
+// Team photo cards — used on the careers page, the Primary page and the Primary landing page.
+const teamPhotosBlock = z.object({
+  type: z.literal("teamPhotos"),
+  eyebrow: z.string(),
+  title: z.string(),
+  intro: z.string().optional(),
+  photos: z
+    .array(
+      z.object({
+        photo: imagePath,
+        alt: z.string(),
+        label: z.string(),
+        caption: z.string(),
+        names: z.string().optional(),
+      }),
+    )
+    .min(1)
+    .max(4),
+});
+
 const cta = z.object({
   label: z.string(),
   href: z.string(),
@@ -111,6 +131,7 @@ const landing = defineCollection({
           type: z.literal("photoStrip"),
           photos: z.array(imagePath).min(2).max(6),
         }),
+        teamPhotosBlock,
         z.object({
           type: z.literal("tuitionFraming"),
         }),
@@ -221,6 +242,7 @@ const pages = defineCollection({
           type: z.literal("photoStrip"),
           photos: z.array(imagePath).min(2).max(6),
         }),
+        teamPhotosBlock,
         z.object({
           type: z.literal("videoTour"),
           eyebrow: z.string().optional(),
