@@ -36,6 +36,7 @@ export const POST: APIRoute = async ({ request }) => {
     `Parent: ${data.parentName}`,
     `Email: ${data.email}`,
     `Child age: ${data.childAge}`,
+    ...(data.program ? [`Program: ${data.program}`] : []),
     `Preferred week: ${data.preferredWeek || "—"}`,
     `Relocating: ${data.relocating || "—"}`,
     `Current Montessori: ${data.currentMontessori || "—"}`,
@@ -58,7 +59,7 @@ export const POST: APIRoute = async ({ request }) => {
       email: data.email,
       name: data.parentName,
       childAge: data.childAge,
-      program: inferProgramFromPage(data.page),
+      program: data.program === "toddler" || data.program === "primary" ? data.program : inferProgramFromPage(data.page),
       source: "tour_form",
       metadata: {
         page: data.page,

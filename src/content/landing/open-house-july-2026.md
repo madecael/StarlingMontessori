@@ -12,6 +12,14 @@ heroLocation: "Saint Mark Episcopal Church · 301 A St SE · Washington, DC 2000
 heroCTAs:
   - { label: "Schedule a private tour →", href: "/lp/primary-2026#tour", variant: "pearly" }
   - { label: "Follow @starlingmontessori", href: "https://www.instagram.com/starlingmontessori/", variant: "outline" }
+# No open house is scheduled right now, so there's no RSVP section. When new
+# dates are set: add `sessions` (and a matching `sessionsLabel`, e.g.
+# "SPRING OPEN HOUSE DATES"), remove `sessionsNote`, update the hero copy, and
+# bring back an RSVP button and the calendlyBooking block.
+sessionsLabel: "NEXT OPEN HOUSE"
+sessionsNote:
+  title: "Dates TBD"
+  body: "We'll share new dates here once they're set — we'd love to welcome you and your child."
 blocks:
   - type: trustStrip
     items:

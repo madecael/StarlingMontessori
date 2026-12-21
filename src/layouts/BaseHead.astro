@@ -55,10 +55,10 @@ const ogImageAbsolute = ogPath.startsWith("http")
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" media="print" onload="this.media='all'" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" media="print" onload="this.media='all'" />
   <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" />
   </noscript>
   {(ga4 || clarity || gtm) && (
     <script set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});`}></script>
@@ -73,7 +73,7 @@ const ogImageAbsolute = ogPath.startsWith("http")
     </>
   )}
   {clarity && (
-    <script set:html={`(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${clarity}");`}></script>
+    <script set:html={`window.__starlingLater=window.__starlingLater||function(fn){var run=function(){('requestIdleCallback' in window)?requestIdleCallback(fn,{timeout:4000}):setTimeout(fn,2000)};if(document.readyState==='complete')run();else addEventListener('load',run,{once:true})};__starlingLater(function(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${clarity}");});`}></script>
   )}
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
@@ -106,5 +106,22 @@ const ogImageAbsolute = ogPath.startsWith("http")
     ...(settings?.data.hours ? { openingHours: settings.data.hours.openingHours } : {}),
   })} />
   <!-- Morning Bell chat widget -->
-  <script src="https://chat.morningbell.school/widget.js" data-site-key="starling-montessori-9fbb0f" async></script>
+  <!-- Loaded after the page is idle so it doesn't compete with the first paint on mobile. -->
+  <script is:inline>
+    (function () {
+      function load() {
+        var s = document.createElement("script");
+        s.src = "https://chat.morningbell.school/widget.js";
+        s.async = true;
+        s.setAttribute("data-site-key", "starling-montessori-9fbb0f");
+        document.body.appendChild(s);
+      }
+      function later() {
+        if ("requestIdleCallback" in window) requestIdleCallback(load, { timeout: 4000 });
+        else setTimeout(load, 2000);
+      }
+      if (document.readyState === "complete") later();
+      else addEventListener("load", later, { once: true });
+    })();
+  </script>
 </head>

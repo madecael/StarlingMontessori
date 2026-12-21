@@ -19,6 +19,8 @@ const d = lp.data;
     location={d.heroLocation}
     ctas={d.heroCTAs}
     sessions={d.sessions}
+    sessionsLabel={d.sessionsLabel}
+    sessionsNote={d.sessionsNote}
     sessionsLocation={d.sessionsLocation}
   />
   {d.blocks.map((b) => <BlockRenderer block={b} />)}

@@ -41,7 +41,7 @@ const { block } = Astro.props;
 {block.type === "contactCard" && <ContactCard eyebrow={block.eyebrow} title={block.title} />}
 {block.type === "contactForm" && <ContactForm eyebrow={block.eyebrow} title={block.title} subtitle={block.subtitle} />}
 {block.type === "careerForm" && <CareerForm eyebrow={block.eyebrow} title={block.title} subtitle={block.subtitle} />}
-{block.type === "openHouseList" && <OpenHouseList eyebrow={block.eyebrow} title={block.title} intro={block.intro} sessions={block.sessions} />}
+{block.type === "openHouseList" && <OpenHouseList eyebrow={block.eyebrow} title={block.title} intro={block.intro} sessions={block.sessions} emptyMessage={block.emptyMessage} />}
 {block.type === "faqAccordion" && <SiteFAQ eyebrow={block.eyebrow} title={block.title} categories={block.categories} />}
 {block.type === "tuitionFraming" && <TuitionFraming />}
 {block.type === "richBody" && <RichBody body={block.body} />}

@@ -1,4 +1,6 @@
-import { defineCollection, z } from "astro:content";
+import { defineCollection } from "astro:content";
+import { glob } from "astro/loaders";
+import { z } from "astro/zod";
 
 const imagePath = z
   .string()
@@ -31,7 +33,7 @@ const cta = z.object({
 });
 
 const settings = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/settings" }),
   schema: z.object({
     schoolName: z.string(),
     phone: z.string(),
@@ -60,11 +62,11 @@ const settings = defineCollection({
 });
 
 const landing = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/landing" }),
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    persona: z.enum(["sarah", "davidmaya"]),
+    persona: z.enum(["sarah", "davidmaya", "general"]),
     eyebrow: z.string(),
     heroHeadline: z.string(),
     heroHeadlineHighlight: z.string().optional(),
@@ -72,8 +74,11 @@ const landing = defineCollection({
     heroPhoto: imagePath,
     heroAlt: z.string().optional(),
     heroLocation: z.string(),
-    heroCTAs: z.array(cta).min(1).max(2),
+    heroCTAs: z.array(cta).max(2).default([]),
     sessions: z.array(z.object({ date: z.string(), time: z.string() })).optional(),
+    sessionsLabel: z.string().optional(),
+    // Shown in the hero dates box when there are no sessions to list.
+    sessionsNote: z.object({ title: z.string(), body: z.string().optional() }).optional(),
     sessionsLocation: z.string().optional(),
     blocks: z.array(
       z.discriminatedUnion("type", [
@@ -148,7 +153,7 @@ const landing = defineCollection({
           eyebrow: z.string(),
           title: z.string(),
           subtitle: z.string(),
-          extraFields: z.array(z.enum(["relocating", "currentMontessori"])).default([]),
+          extraFields: z.array(z.enum(["relocating", "currentMontessori", "program"])).default([]),
           submitLabel: z.string().default("Send request"),
         }),
         z.object({
@@ -183,11 +188,18 @@ const landing = defineCollection({
 });
 
 const pages = defineCollection({
-  type: "content",
+  loader: glob({
+    pattern: "**/*.md",
+    base: "./src/content/pages",
+    generateId: ({ entry, data }) =>
+      typeof data.slug === "string" && data.slug
+        ? data.slug
+        : entry.replace(/\.md$/, ""),
+  }),
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    slug: z.string().optional(),  // for sitemap + canonicals (Astro reserves `slug` from frontmatter)
+    slug: z.string().optional(),
     hero: z
       .object({
         eyebrow: z.string().optional(),
@@ -337,6 +349,7 @@ const pages = defineCollection({
           title: z.string(),
           intro: z.string().optional(),
           sessions: z.array(z.object({ date: z.string(), time: z.string(), location: z.string(), spotsLeft: z.number().optional() })),
+          emptyMessage: z.string().optional(),
         }),
         z.object({
           type: z.literal("faqAccordion"),

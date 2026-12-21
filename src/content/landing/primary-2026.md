@@ -1,17 +1,17 @@
 ---
-title: "Primary Montessori on Capitol Hill, ages 3–6 — Reserve your tour"
-description: "A small Primary classroom (ages 3–6) led by an AMI-trained guide at Saint Mark Episcopal on Capitol Hill. Now enrolling for January. Reserve your tour."
+title: "Montessori Pre-K & Kindergarten in Washington, DC (Ages 3–6) | Capitol Hill"
+description: "Starling Montessori School offers Montessori pre-K and kindergarten for ages 3–6 on Capitol Hill, Washington, DC: a small class led by an AMI-trained guide. Now enrolling for January. Schedule a tour."
 persona: davidmaya
-eyebrow: "PRIMARY CLASSROOM · AGES 3–6"
-heroHeadline: "Starling Montessori School — a new Primary classroom on Capitol Hill, Washington DC."
-heroHeadlineHighlight: "Capitol Hill"
-heroSubhead: "Ages 3 to 6, a small class of twelve led by an AMI-trained guide — now welcoming new children for January, for families who want their child to grow inside an authentic, three-year Primary cycle."
+eyebrow: "MONTESSORI SCHOOL · CAPITOL HILL, DC"
+heroHeadline: "Montessori Pre-K & Kindergarten in Washington, DC (ages 3–6), Capitol Hill."
+heroHeadlineHighlight: "Pre-K & Kindergarten"
+heroSubhead: "The Primary Classroom at Starling Montessori School: pre-K and kindergarten in one authentic, three-year Montessori cycle, with a small class of twelve children led by an AMI-trained guide on Capitol Hill. Now welcoming new children for January."
 heroPhoto: "/images/photos/pink-tower-build.webp"
 heroAlt: "A Starling child carefully placing the top cube of the Pink Tower — a foundational Montessori sensorial material"
 heroLocation: "Saint Mark Episcopal Church · 301 A St SE · Capitol Hill · Ages 2.5–6"
 heroCTAs:
-  - { label: "Reserve a tour →", href: "#tour", variant: "pearly" }
-  - { label: "See the space ↓", href: "#space", variant: "outline" }
+  - { label: "Schedule a tour →", href: "#tour", variant: "pearly" }
+  - { label: "See the classroom ↓", href: "#space", variant: "outline" }
 blocks:
   - type: amiContinuity
     eyebrow: "AMI CONTINUITY"
@@ -94,4 +94,5 @@ blocks:
       - { q: "What happens if our family relocates again?", a: "We provide a transcript-style summary of your child's Montessori work that any AMI school can use to continue placement. Families relocating internationally have used this with schools across Europe and Asia." }
       - { q: "Do you accept DC vouchers or financial aid?", a: "We accept military subsidies through Child Care Aware of America. For other situations, please reach out — we'll discuss what's possible." }
       - { q: "Will the Primary continue through kindergarten?", a: "Yes — the AMI Primary cycle is a three-year experience including the kindergarten year. Children stay in the same classroom from age 3 through 6." }
+      - { q: "Is this a pre-K program?", a: "Yes. Our Primary Classroom is Montessori pre-K (PK3 and PK4) and kindergarten in one mixed-age room for children ages 3 to 6, here on Capitol Hill in Washington, DC. Many families come to us as an alternative to the DC public pre-K lottery." }
 ---

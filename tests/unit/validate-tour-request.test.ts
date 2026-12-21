@@ -11,9 +11,17 @@ describe("tourRequestSchema", () => {
       relocating: "",
       currentMontessori: "",
       company: "",
+      program: "",
       page: "toddler-capitol-hill",
     };
     expect(() => tourRequestSchema.parse(data)).not.toThrow();
+  });
+
+  it("accepts a program from the general LP and rejects unknown ones", () => {
+    const base = { parentName: "x", email: "x@y.com", childAge: "4", company: "", page: "montessori-school-dc" };
+    expect(tourRequestSchema.parse({ ...base, program: "primary" }).program).toBe("primary");
+    expect(tourRequestSchema.parse(base).program).toBe("");
+    expect(() => tourRequestSchema.parse({ ...base, program: "elementary" })).toThrow();
   });
 
   it("rejects missing parentName", () => {
@@ -34,7 +42,7 @@ describe("tourRequestSchema", () => {
 
 describe("API contract sanity", () => {
   it("schema covers all fields the form sends", () => {
-    const sentByForm = ["parentName","email","childAge","preferredWeek","relocating","currentMontessori","page","company"];
+    const sentByForm = ["parentName","email","childAge","preferredWeek","relocating","currentMontessori","program","page","company"];
     const known = Object.keys(tourRequestSchema.shape);
     for (const k of sentByForm) expect(known).toContain(k);
   });

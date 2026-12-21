@@ -9,7 +9,7 @@ import GtmNoscript from "../components/GtmNoscript.astro";
 interface Props {
   title: string;
   description: string;
-  ctaLabel: string;
+  ctaLabel?: string;
   ctaHref?: string;
   ctaTrigger?: "modal" | "link";
   noindex?: boolean;

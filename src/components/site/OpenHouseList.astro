@@ -1,6 +1,6 @@
 ---
-interface Props { eyebrow: string; title: string; intro?: string; sessions: { date: string; time: string; location: string; spotsLeft?: number }[]; }
-const { eyebrow, title, intro, sessions } = Astro.props;
+interface Props { eyebrow: string; title: string; intro?: string; sessions: { date: string; time: string; location: string; spotsLeft?: number }[]; emptyMessage?: string; }
+const { eyebrow, title, intro, sessions, emptyMessage = "We'll post them here as soon as they're set. In the meantime, get in touch to schedule a private tour." } = Astro.props;
 ---
 <section class="px-6 lg:px-8 py-16 max-w-[1240px] mx-auto">
   <div class="eyebrow">{eyebrow}</div>
@@ -10,7 +10,7 @@ const { eyebrow, title, intro, sessions } = Astro.props;
     <div class="bg-white rounded-2xl p-7 max-w-2xl">
       <div class="text-[11px] uppercase tracking-eyebrow font-semibold text-pearly-deep">Next open house</div>
       <div class="text-xl font-light text-cetacean mt-1">Dates TBD</div>
-      <p class="text-sm text-cetacean-70 mt-2 leading-relaxed">We'll post them here as soon as they're set. In the meantime, private tours are available — pick a time above.</p>
+      <p class="text-sm text-cetacean-70 mt-2 leading-relaxed">{emptyMessage}</p>
     </div>
   ) : (
     <ul class="grid gap-3 md:grid-cols-2 lg:grid-cols-3">

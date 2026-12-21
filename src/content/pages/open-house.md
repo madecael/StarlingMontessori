@@ -17,7 +17,11 @@ blocks:
     eyebrow: "GROUP OPEN HOUSES"
     title: "More open houses to come."
     intro: "Our July open houses have passed — thank you to every family who came to walk the classroom with us. Stay tuned for future open houses: we'll share new dates here and on Instagram at @starlingmontessori."
+    # No open house scheduled right now. When new dates are set, add sessions here
+    # and re-add the RSVP section on /lp/open-house-july-2026: each card's RSVP
+    # button links to it (#rsvp).
     sessions: []
+    emptyMessage: "We'll post them here as soon as they're set. In the meantime, a private tour is a lovely way to see the classroom — choose a time above."
   - type: processTimeline
     eyebrow: "WHAT TO EXPECT"
     title: "From request to first day."

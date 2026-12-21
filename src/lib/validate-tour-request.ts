@@ -7,6 +7,8 @@ export const tourRequestSchema = z.object({
   preferredWeek: z.string().trim().max(200).default(""),
   relocating: z.string().trim().max(200).default(""),
   currentMontessori: z.string().trim().max(300).default(""),
+  // Set by the general LP's program picker; the program LPs leave it empty.
+  program: z.enum(["", "toddler", "primary", "unsure"]).default(""),
   page: z.string().trim().min(1).max(100),
   company: z.literal(""), // honeypot — must be empty
 });
