@@ -1052,7 +1052,7 @@ export const SEED_POSTS: SocialPost[] = [
       ),
     ],
     caption:
-      "Wishing you peace and focus this holiday.\n\nIn our classroom, children practice walking on the line: one careful step at a time, often carrying something special. It's a kind of moving meditation, and a lovely way to slow down together.\n\nMerry Christmas from all of us at Starling.",
+      "In our classroom, children practice walking on the line: one careful step at a time, often carrying something special. It's a kind of moving meditation, and a lovely way to slow down together.\n\nThat's our wish for you this holiday: a little of that same peace and focus, and unhurried time with the people you love.\n\nMerry Christmas from all of us at Starling.",
     hashtags: "#StarlingMontessori #MontessoriLife #MerryChristmas #CapitolHillDC #WashingtonDC",
     cta: "",
     bioLink: "/",
