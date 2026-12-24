@@ -1036,6 +1036,33 @@ export const SEED_POSTS: SocialPost[] = [
     createdAt: "2026-12-19T12:00:00.000Z",
     updatedAt: "2026-12-19T12:00:00.000Z",
   },
+
+  // ── COMMUNITY · CHRISTMAS ─────────────────────────────────────────────────
+  {
+    id: "christmas-2026",
+    date: "2026-12-25",
+    title: "Reel — Peace and focus (Christmas)",
+    format: "reel",
+    pillar: "Community · Holiday",
+    channel: "Instagram Reel",
+    images: [
+      img(
+        "christmas-2026-cover.png",
+        "A young child in overalls walks carefully along the line on an oval rug, hands together. Footer: Wishing you peace and focus this holiday. Merry Christmas from all of us at Starling.",
+      ),
+    ],
+    caption:
+      "Wishing you peace and focus this holiday.\n\nIn our classroom, children practice walking on the line: one careful step at a time, often carrying something special. It's a kind of moving meditation, and a lovely way to slow down together.\n\nMerry Christmas from all of us at Starling.",
+    hashtags: "#StarlingMontessori #MontessoriLife #MerryChristmas #CapitolHillDC #WashingtonDC",
+    cta: "",
+    bioLink: "/",
+    notes:
+      "25s reel: walking on the line, circle time on the rug, then two Winter Party clips (snowman and Santa stickers kept). Original sound is muted: add a calm instrumental from Instagram's music library when posting. The walking clip shows children's faces without stickers: confirm photo permission before posting.",
+    locked: false,
+    status: "draft",
+    createdAt: "2026-12-24T12:00:00.000Z",
+    updatedAt: "2026-12-24T12:00:00.000Z",
+  },
 ];
 
 // Sort: dated posts ascending by date, backlog (date null) last. Ties broken by
@@ -1057,6 +1084,7 @@ function sortPosts(posts: SocialPost[]): SocialPost[] {
 const POST_VIDEOS: Record<string, PostVideo[]> = {
   "reel-toddler-room": [{ src: "/social/videos/reel-toddler-room.mp4", label: "Promo Video A — 15s cut (9×16)" }],
   "reel-windows": [{ src: "/social/videos/reel-windows.mp4", label: "Video C — 16s cut (9×16)" }],
+  "christmas-2026": [{ src: "/social/videos/christmas-2026.mp4", label: "Christmas reel — 25s (9×16)" }],
 };
 
 // Decorate a post with its videos for RETURN only. Never call this on an object

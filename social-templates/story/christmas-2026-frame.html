@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Starling IG Reel frame — Christmas 2026 (video window + caption footer) 1080×1920</title>
+<link rel="stylesheet" href="../tokens.css">
+<style>
+  html, body { margin: 0; }
+  body { background: #ECE6DB; display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  .artboard {
+    width: 1080px; height: 1920px; background: #0C163D;
+    position: relative; overflow: hidden; font-family: var(--font-sans);
+  }
+</style>
+</head>
+<body>
+  <!-- Background frame for the Christmas reel. The clips are laid over the top
+       1080×1350 (4:5) window with ffmpeg; this file supplies the caption footer.
+       Footer text sits high in the navy area so Instagram's caption overlay
+       (bottom ~300px) and right-hand icons don't cover it. -->
+  <div class="artboard">
+    <div style="position:absolute; left:0; right:0; top:1368px; display:flex; align-items:center; padding:0 120px 0 72px; box-sizing:border-box;">
+      <img src="../assets/bird-cream.png" alt="Starling" style="height:132px; width:auto; object-fit:contain; display:block; flex:none;">
+      <div style="width:3px; height:150px; background:#66CEE7; border-radius:2px; margin:0 48px 0 56px; flex:none;"></div>
+      <div>
+        <div style="font-family:var(--font-display); font-style:italic; font-weight:500; font-size:60px; line-height:1.08; color:#66CEE7; max-width:600px;">Wishing you peace and focus this&nbsp;holiday.</div>
+        <div style="font-family:var(--font-sans); font-weight:400; font-size:34px; line-height:1.35; color:#FFF7EB; margin-top:16px; max-width:600px;">Merry Christmas from all of us at&nbsp;Starling.</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
