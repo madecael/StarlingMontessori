@@ -26,6 +26,32 @@ const teamPhotosBlock = z.object({
     .max(4),
 });
 
+// People with a photo, role and short bio, grouped by classroom (About page).
+const staffBiosBlock = z.object({
+  type: z.literal("staffBios"),
+  eyebrow: z.string(),
+  title: z.string(),
+  intro: z.string().optional(),
+  groups: z
+    .array(
+      z.object({
+        label: z.string(),
+        people: z
+          .array(
+            z.object({
+              name: z.string(),
+              role: z.string(),
+              bio: z.string(),
+              photo: imagePath.optional(),
+              photoAlt: z.string().optional(),
+            }),
+          )
+          .min(1),
+      }),
+    )
+    .min(1),
+});
+
 const cta = z.object({
   label: z.string(),
   href: z.string(),
@@ -255,6 +281,7 @@ const pages = defineCollection({
           photos: z.array(imagePath).min(2).max(6),
         }),
         teamPhotosBlock,
+        staffBiosBlock,
         z.object({
           type: z.literal("videoTour"),
           eyebrow: z.string().optional(),
