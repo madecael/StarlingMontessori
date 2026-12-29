@@ -33,7 +33,7 @@ blocks:
       - eyebrow: "PRIMARY CLASSROOM"
         title: "Ages 3–6."
         ages: "ENROLLING NOW"
-        body: "A small Primary classroom led by an AMI-trained guide at Saint Mark Episcopal — a class of twelve, now welcoming children for January."
+        body: "A small Primary classroom led by an AMI-trained guide at Saint Mark Episcopal — a class of twelve, now enrolling."
         photo: "/images/photos/kids-working-shapes.webp"
         photoAlt: "Two Starling children sorting wooden geometric shapes onto a work mat — a sensorial Montessori material"
         cta: { label: "Learn more →", href: "/programs/primary", variant: "ghost" }

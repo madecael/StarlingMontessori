@@ -1,14 +1,14 @@
 ---
 title: "Montessori Pre-K & Kindergarten in Washington, DC (Ages 3–6) | Capitol Hill"
-description: "Starling Montessori School offers Montessori pre-K and kindergarten for ages 3–6 on Capitol Hill, Washington, DC: a small class led by an AMI-trained guide. Now enrolling for January. Schedule a tour."
+description: "Starling Montessori School offers Montessori pre-K and kindergarten for ages 3–6 on Capitol Hill, Washington, DC: a small class led by an AMI-trained guide. Now enrolling. Schedule a tour."
 persona: davidmaya
 eyebrow: "MONTESSORI SCHOOL · CAPITOL HILL, DC"
 heroHeadline: "Montessori Pre-K & Kindergarten in Washington, DC (ages 3–6), Capitol Hill."
 heroHeadlineHighlight: "Pre-K & Kindergarten"
-heroSubhead: "The Primary Classroom at Starling Montessori School: pre-K and kindergarten in one authentic, three-year Montessori cycle, with a small class of twelve children led by an AMI-trained guide on Capitol Hill. Now welcoming new children for January."
+heroSubhead: "The Primary Classroom at Starling Montessori School: pre-K and kindergarten in one authentic, three-year Montessori cycle, with a small class of twelve children led by an AMI-trained guide on Capitol Hill. Now enrolling."
 heroPhoto: "/images/photos/pink-tower-build.webp"
 heroAlt: "A Starling child carefully placing the top cube of the Pink Tower — a foundational Montessori sensorial material"
-heroLocation: "Saint Mark Episcopal Church · 301 A St SE · Capitol Hill · Ages 2.5–6"
+heroLocation: "Saint Mark Episcopal Church · 301 A St SE · Capitol Hill · Ages 3–6"
 heroCTAs:
   - { label: "Schedule a tour →", href: "#tour", variant: "pearly" }
   - { label: "See the classroom ↓", href: "#space", variant: "outline" }
@@ -37,13 +37,13 @@ blocks:
       - { quote: "Our family has had a wonderful experience at Starling Montessori School during these past few months.", attribution: "Monica, Starling Parent (2024–25)" }
       - { quote: "When we found Starling Montessori and took a tour, we knew immediately that it was a special place.", attribution: "Hannah, Current Starling Parent" }
   - type: timeline
-    eyebrow: "YOUR PATH TO A JANUARY START"
+    eyebrow: "YOUR PATH TO A FIRST DAY"
     title: "Four steps. A few weeks."
     steps:
       - { label: "Tour", period: "This month", final: false }
       - { label: "Reserve", period: "After your tour", final: false }
       - { label: "Orientation", period: "Before day one", final: false }
-      - { label: "First day", period: "Jan 2027", final: true }
+      - { label: "First day", period: "When you're ready", final: true }
   - type: spaceShowcase
     eyebrow: "THE CLASSROOM"
     title: "Saint Mark Episcopal Church."

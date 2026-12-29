@@ -1,6 +1,6 @@
 ---
 title: "Primary Program (3–6) · Starling Montessori"
-description: "Our Primary classroom at Saint Mark Episcopal, led by an AMI-trained guide. A class of twelve, three-year cycle, ages 3–6. Now enrolling for January."
+description: "Our Primary classroom at Saint Mark Episcopal, led by an AMI-trained guide. A class of twelve, three-year cycle, ages 3–6. Now enrolling."
 slug: "programs/primary"
 hero:
   eyebrow: "PRIMARY CLASSROOM · AGES 3–6"
@@ -39,7 +39,7 @@ blocks:
       - { time: "11:30–12:30", label: "Outdoor play", body: "Outdoor play at our Toddler Community's playground or a nearby Capitol Hill park." }
       - { time: "12:30", label: "Half-day dismissal", body: "Half-day families pick up here. Full-day children continue with the afternoon." }
       - { time: "1:00–1:30", label: "Lunch", body: "Children prepare, serve, and share a family-style lunch together." }
-      - { time: "1:30–3:30", label: "Afternoon work cycle", body: "Group lessons, projects, and continued exploration. Children under 3 rest and nap in the Primary room from 1:30 to 3:00." }
+      - { time: "1:30–3:30", label: "Afternoon work cycle", body: "Group lessons, projects, and continued exploration. Younger children rest and nap in the Primary room from 1:30 to 3:00." }
   - type: materialsGrid
     eyebrow: "WHAT THEY WORK WITH"
     title: "Materials & curriculum at the Primary stage."
@@ -52,7 +52,7 @@ blocks:
       - { name: "Art & Music", examples: ["Drawing, painting, modeling", "Singing, instruments, listening"] }
   - type: tuitionFraming
   - type: enrollCTA
-    eyebrow: "NOW ENROLLING · JANUARY"
+    eyebrow: "NOW ENROLLING"
     title: "Come see the classroom."
     primary: { label: "Reserve a tour", href: "/open-house", variant: "pearly" }
     secondary: { label: "Relocating? Request a virtual tour", href: "/lp/primary-2026#tour", variant: "ghost" }

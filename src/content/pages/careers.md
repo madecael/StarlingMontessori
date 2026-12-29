@@ -54,6 +54,7 @@ blocks:
           - { label: "AMI — Association Montessori Internationale", href: "https://montessori-ami.org/training-programmes/job-openings/starling-montessori-school-washington-dc" }
       - title: "Toddler Classroom Assistant"
         type: "Full-time or part-time"
+        immediate: true
         summary: "Work alongside the lead guide in our Toddler Community (ages 24–36 months) on Capitol Hill — a small group at a 1:4 ratio."
         qualifications:
           - { label: "Indeed — view and apply", href: "https://www.indeed.com/viewjob?jk=930bb20f6edf6434" }

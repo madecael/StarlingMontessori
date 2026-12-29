@@ -58,5 +58,5 @@ blocks:
       - { q: "How does this compare to public Montessori?", a: "Public Montessori options on Capitol Hill (e.g. Logan, Lee) are lottery-based and free. Starling is private and tour-to-enroll — placement is certain when you reserve a seat." }
       - { q: "Is Starling a Montessori school or a daycare?", a: "Starling is a Montessori school in Washington, DC. Our toddler program follows the AMI Montessori approach, with a prepared classroom, AMI-trained guides and a calm daily rhythm, right here on Capitol Hill." }
       - { q: "What ages do you accept?", a: "Our Toddler Community welcomes children from 24 to 36 months. Our Primary Classroom is for ages 3 to 6." }
-      - { q: "When can my child start?", a: "Enrollment is open now, with children starting in January. Tours run every week. We encourage families to schedule early — seats are limited." }
+      - { q: "When can my child start?", a: "We are now enrolling. Tours run every week. We encourage families to schedule early — seats are limited." }
 ---
