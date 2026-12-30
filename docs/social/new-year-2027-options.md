@@ -40,9 +40,15 @@ Caption:
 >
 > #StarlingMontessori #HappyNewYear #MontessoriLife #CapitolHillDC #WashingtonDC
 
-## Option C: "A Montessori intention for 2027" tip card
+## Option C: "A Montessori intention for 2027" carousel (3 slides)
 
-File: `new-year-intention.png`
+Files: `new-year-intention-1.png` … `new-year-intention-3.png`
+
+1. Tip card: A MONTESSORI INTENTION FOR 2027 / Let them help. / Pouring water, setting the table, matching socks: real work builds independence and focus. Show them slowly, then step back.
+2. Guide presenting work on the rug: *Show them slowly.* / Our guides present each activity with calm, careful movements.
+3. Toddler working on their own: *Then step back.* / And let small hands find their own way.
+
+Slides 2 and 3 use the same photos as Option A's slides 4 and 5. Only one option gets posted, so they never appear twice.
 
 Caption:
 
