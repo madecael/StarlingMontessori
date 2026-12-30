@@ -57,5 +57,5 @@ blocks:
       - { q: "What ages do you accept?", a: "Our toddler program welcomes children from 24 to 36 months. Our Primary Classroom is Montessori pre-K and kindergarten for ages 3 to 6." }
       - { q: "What does AMI mean — and why does it matter?", a: "AMI (Association Montessori Internationale) is the organization founded by Maria Montessori herself. AMI-trained guides have completed a rigorous diploma program anchored in her curriculum and child-development research. Our school is not AMI-accredited, which requires years of operation, but we hire AMI-trained guides and follow the AMI standard." }
       - { q: "How is this different from public pre-K in DC?", a: "Public Montessori options on Capitol Hill are free and lottery-based, so placement isn't certain. Starling is a private Montessori school where you tour, then reserve a seat in a small class." }
-      - { q: "When can my child start?", a: "Enrollment is open now, with children starting in January. Tours run every week, and seats are limited." }
+      - { q: "When can my child start?", a: "We are now enrolling. Tours run every week, and seats are limited." }
 ---
