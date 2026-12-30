@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Starling IG Carousel — 2026 in polaroids (seamless, 8 slides of 1080×1350)</title>
+<link rel="stylesheet" href="../tokens.css">
+<style>
+  html, body { margin: 0; }
+  body { background: #ECE6DB; }
+  .artboard {
+    width: 8640px; height: 1350px; background: #FFF7EB;
+    position: relative; overflow: hidden; font-family: var(--font-sans);
+  }
+  /* Polaroid: white frame, 3:4 photo window, month strip at the bottom.
+     Spacing is a 720px pitch, so every other slide edge cuts a polaroid in half
+     (the "seamless" swipe) and the other edges fall in the gaps. */
+  .polaroid {
+    position: absolute; top: 198px; width: 598px; height: 953px; box-sizing: border-box;
+    background: #FFFFFF; border-radius: 6px;
+    box-shadow: 0 1px 2px rgba(12,22,61,0.06), 0 10px 28px rgba(12,22,61,0.08);
+  }
+  .photo {
+    position: absolute; left: 28px; right: 28px; top: 72px; height: 722px; overflow: hidden;
+    background: #E4F4F9; display: flex; align-items: center; justify-content: center;
+  }
+  .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .ph { font-family: var(--font-display); font-style: italic; font-size: 40px; color: #4A557A; opacity: 0.45; }
+  .label {
+    position: absolute; left: 30px; bottom: 62px;
+    font-family: var(--font-sans); font-weight: 700; font-size: 22px; letter-spacing: 0.24em;
+    color: #8B5C7E;
+  }
+  .mark { position: absolute; right: 30px; bottom: 48px; height: 50px; width: auto; opacity: 0.8; }
+</style>
+</head>
+<body>
+  <!-- Seamless carousel: render with `npm run render:social -- recap-2026`; the
+       renderer cuts this 8640px strip into 8 slides (recap-2026-1.png … -8.png).
+       Photos: social-templates/assets/photos/recap-2026-01.webp … -12.webp (3:4 portrait).
+       Until a photo exists its window shows a placeholder. Tune framing per photo
+       with the img's object-position. -->
+  <div class="artboard">
+    <!-- Slide 1 header -->
+    <div style="position:absolute; left:61px; top:104px; font-family:var(--font-sans); font-weight:700; font-size:26px; letter-spacing:0.24em; color:#8B5C7E;">OUR 2026 AT STARLING</div>
+
+    <!-- January: Child shoveling snow -->
+    <div class="polaroid" style="left:61px;">
+      <div class="photo"><span class="ph">January photo</span><img src="../assets/photos/recap-2026-01.webp" alt="" style="object-position:50% 50%;" onerror="this.remove()"></div>
+      <div class="label">JANUARY 2026</div><img class="mark" src="../assets/bird-blue.png" alt="">
+    </div>
+    <!-- February: Knobbed cylinders -->
+    <div class="polaroid" style="left:781px;">
+      <div class="photo"><span class="ph">February photo</span><img src="../assets/photos/recap-2026-02.webp" alt="" style="object-position:50% 50%;" onerror="this.remove()"></div>
+      <div class="label">FEBRUARY 2026</div><img class="mark" src="../assets/bird-blue.png" alt="">
+    </div>
+    <!-- March: Story time on the rug -->
+    <div class="polaroid" style="left:1501px;">
+      <div class="photo"><span class="ph">March photo</span><img src="../assets/photos/recap-2026-03.webp" alt="" style="object-position:50% 50%;" onerror="this.remove()"></div>
+      <div class="label">MARCH 2026</div><img class="mark" src="../assets/bird-blue.png" alt="">
+    </div>
+    <!-- April: Reading with a guide -->
+    <div class="polaroid" style="left:2221px;">
+      <div class="photo"><span class="ph">April photo</span><img src="../assets/photos/recap-2026-04.webp" alt="" style="object-position:50% 50%;" onerror="this.remove()"></div>
+      <div class="label">APRIL 2026</div><img class="mark" src="../assets/bird-blue.png" alt="">
+    </div>
+    <!-- May: Watering the garden -->
+    <div class="polaroid" style="left:2941px;">
+      <div class="photo"><span class="ph">May photo</span><img src="../assets/photos/recap-2026-05.webp" alt="" style="object-position:50% 50%;" onerror="this.remove()"></div>
+      <div class="label">MAY 2026</div><img class="mark" src="../assets/bird-blue.png" alt="">
+    </div>
+    <!-- June: Our team -->
+    <div class="polaroid" style="left:3661px;">
+      <div class="photo"><span class="ph">June photo</span><img src="../assets/photos/recap-2026-06.webp" alt="" style="object-position:50% 50%;" onerror="this.remove()"></div>
+      <div class="label">JUNE 2026</div><img class="mark" src="../assets/bird-blue.png" alt="">
+    </div>
+    <!-- July: A walk together -->
+    <div class="polaroid" style="left:4381px;">
+      <div class="photo"><span class="ph">July photo</span><img src="../assets/photos/recap-2026-07.webp" alt="" style="object-position:50% 50%;" onerror="this.remove()"></div>
+      <div class="label">JULY 2026</div><img class="mark" src="../assets/bird-blue.png" alt="">
+    </div>
+    <!-- August: Welcoming our Primary guides -->
+    <div class="polaroid" style="left:5101px;">
+      <div class="photo"><span class="ph">August photo</span><img src="../assets/photos/recap-2026-08.webp" alt="" style="object-position:50% 50%;" onerror="this.remove()"></div>
+      <div class="label">AUGUST 2026</div><img class="mark" src="../assets/bird-blue.png" alt="">
+    </div>
+    <!-- September: Number rods -->
+    <div class="polaroid" style="left:5821px;">
+      <div class="photo"><span class="ph">September photo</span><img src="../assets/photos/recap-2026-09.webp" alt="" style="object-position:50% 50%;" onerror="this.remove()"></div>
+      <div class="label">SEPTEMBER 2026</div><img class="mark" src="../assets/bird-blue.png" alt="">
+    </div>
+    <!-- October: Pumpkin patch -->
+    <div class="polaroid" style="left:6541px;">
+      <div class="photo"><span class="ph">October photo</span><img src="../assets/photos/recap-2026-10.webp" alt="" style="object-position:50% 50%;" onerror="this.remove()"></div>
+      <div class="label">OCTOBER 2026</div><img class="mark" src="../assets/bird-blue.png" alt="">
+    </div>
+    <!-- November: Leaf painting -->
+    <div class="polaroid" style="left:7261px;">
+      <div class="photo"><span class="ph">November photo</span><img src="../assets/photos/recap-2026-11.webp" alt="" style="object-position:50% 50%;" onerror="this.remove()"></div>
+      <div class="label">NOVEMBER 2026</div><img class="mark" src="../assets/bird-blue.png" alt="">
+    </div>
+    <!-- December: Building a tree, Montessori style -->
+    <div class="polaroid" style="left:7981px;">
+      <div class="photo"><span class="ph">December photo</span><img src="../assets/photos/recap-2026-12.webp" alt="" style="object-position:50% 50%;" onerror="this.remove()"></div>
+      <div class="label">DECEMBER 2026</div><img class="mark" src="../assets/bird-blue.png" alt="">
+    </div>
+
+    <!-- Slide 8 sign-off, under December -->
+    <div style="position:absolute; right:61px; top:1201px; display:flex; align-items:baseline; gap:26px;">
+      <div style="font-family:var(--font-display); font-style:italic; font-weight:500; font-size:46px; color:#0C163D;">Happy New Year.</div>
+      <div style="font-family:var(--font-sans); font-weight:600; font-size:24px; letter-spacing:0.04em; color:#0C163D; opacity:0.55;">@starlingmontessori</div>
+    </div>
+  </div>
+</body>
+</html>

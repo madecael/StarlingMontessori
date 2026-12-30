@@ -36,6 +36,9 @@ const SUBDIRS = {
   square: { viewport: { width: 1120, height: 1120 } },
   story: { viewport: { width: 1120, height: 1960 } },
   forms: { viewport: { width: 1800, height: 600 } },
+  // Seamless carousels: one wide artboard (N × 1080 wide) that is also cut
+  // into N slides, written as <name>-1.png … <name>-N.png (+ thumbs).
+  panorama: { viewport: { width: 11000, height: 1500 }, sliceWidth: 1080 },
 };
 
 const CONTENT_TYPES = {
@@ -191,6 +194,23 @@ async function main() {
         console.log(
           `rendered ${base}.png (${meta.width}x${meta.height}) + thumb ${base}.jpg`
         );
+
+        // Panorama templates: cut the strip into carousel slides.
+        const { sliceWidth } = SUBDIRS[subdir];
+        if (sliceWidth) {
+          const count = Math.round(meta.width / sliceWidth);
+          for (let i = 0; i < count; i += 1) {
+            const slidePng = path.join(outDir, `${base}-${i + 1}.png`);
+            await sharp(pngPath)
+              .extract({ left: i * sliceWidth, top: 0, width: sliceWidth, height: meta.height })
+              .toFile(slidePng);
+            await sharp(slidePng)
+              .resize({ width: 560 })
+              .jpeg({ quality: 82 })
+              .toFile(path.join(thumbsDir, `${base}-${i + 1}.jpg`));
+          }
+          console.log(`  sliced into ${count} slides: ${base}-1.png … ${base}-${count}.png`);
+        }
         rendered += 1;
       } finally {
         await page.close();

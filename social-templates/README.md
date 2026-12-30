@@ -19,6 +19,7 @@ social-templates/
     photos/                   Six real Starling photos (see mapping below)
   square/                     8 × 1080×1080 posts
   story/                      3 × 1080×1920 stories
+  panorama/                   seamless carousels: one N×1080-wide strip, auto-cut into N slides
 ```
 
 ### Square posts (1080×1080)
