@@ -5,10 +5,17 @@
 <title>Starling IG Carousel — 2026 in polaroids (seamless, 8 slides of 1080×1350)</title>
 <link rel="stylesheet" href="../tokens.css">
 <style>
+  /* Palette: variations of this layout change only these values. */
+  :root {
+    --bg: #FFF7EB; --frame: #FFFFFF; --shadow: rgba(12,22,61,0.08); --shadow-tight: rgba(12,22,61,0.06);
+    --placeholder: #E4F4F9; --placeholder-text: #4A557A;
+    --label: #8B5C7E; --mark-opacity: 0.8;
+    --header: #8B5C7E; --signoff: #0C163D; --handle: #0C163D; --handle-opacity: 0.55;
+  }
   html, body { margin: 0; }
   body { background: #ECE6DB; }
   .artboard {
-    width: 8640px; height: 1350px; background: #FFF7EB;
+    width: 8640px; height: 1350px; background: var(--bg);
     position: relative; overflow: hidden; font-family: var(--font-sans);
   }
   /* Polaroid: white frame, 3:4 photo window, month strip at the bottom.
@@ -16,21 +23,21 @@
      (the "seamless" swipe) and the other edges fall in the gaps. */
   .polaroid {
     position: absolute; top: 198px; width: 598px; height: 953px; box-sizing: border-box;
-    background: #FFFFFF; border-radius: 6px;
-    box-shadow: 0 1px 2px rgba(12,22,61,0.06), 0 10px 28px rgba(12,22,61,0.08);
+    background: var(--frame); border-radius: 6px;
+    box-shadow: 0 1px 2px var(--shadow-tight), 0 10px 28px var(--shadow);
   }
   .photo {
     position: absolute; left: 28px; right: 28px; top: 72px; height: 722px; overflow: hidden;
-    background: #E4F4F9; display: flex; align-items: center; justify-content: center;
+    background: var(--placeholder); display: flex; align-items: center; justify-content: center;
   }
   .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .ph { font-family: var(--font-display); font-style: italic; font-size: 40px; color: #4A557A; opacity: 0.45; }
+  .ph { font-family: var(--font-display); font-style: italic; font-size: 40px; color: var(--placeholder-text); opacity: 0.45; }
   .label {
     position: absolute; left: 30px; bottom: 62px;
     font-family: var(--font-sans); font-weight: 700; font-size: 22px; letter-spacing: 0.24em;
-    color: #8B5C7E;
+    color: var(--label);
   }
-  .mark { position: absolute; right: 30px; bottom: 48px; height: 50px; width: auto; opacity: 0.8; }
+  .mark { position: absolute; right: 30px; bottom: 48px; height: 50px; width: auto; opacity: var(--mark-opacity); }
 </style>
 </head>
 <body>
@@ -41,7 +48,7 @@
        with the img's object-position. -->
   <div class="artboard">
     <!-- Slide 1 header -->
-    <div style="position:absolute; left:61px; top:104px; font-family:var(--font-sans); font-weight:700; font-size:26px; letter-spacing:0.24em; color:#8B5C7E;">OUR 2026 AT STARLING</div>
+    <div style="position:absolute; left:61px; top:104px; font-family:var(--font-sans); font-weight:700; font-size:26px; letter-spacing:0.24em; color:var(--header);">OUR 2026 AT STARLING</div>
 
     <!-- January: Child shoveling snow -->
     <div class="polaroid" style="left:61px;">
@@ -106,8 +113,8 @@
 
     <!-- Slide 8 sign-off, under December -->
     <div style="position:absolute; right:61px; top:1201px; display:flex; align-items:baseline; gap:26px;">
-      <div style="font-family:var(--font-display); font-style:italic; font-weight:500; font-size:46px; color:#0C163D;">Happy New Year.</div>
-      <div style="font-family:var(--font-sans); font-weight:600; font-size:24px; letter-spacing:0.04em; color:#0C163D; opacity:0.55;">@starlingmontessori</div>
+      <div style="font-family:var(--font-display); font-style:italic; font-weight:500; font-size:46px; color:var(--signoff);">Happy New Year.</div>
+      <div style="font-family:var(--font-sans); font-weight:600; font-size:24px; letter-spacing:0.04em; color:var(--handle); opacity:var(--handle-opacity);">@starlingmontessori</div>
     </div>
   </div>
 </body>
