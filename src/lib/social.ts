@@ -1063,6 +1063,37 @@ export const SEED_POSTS: SocialPost[] = [
     createdAt: "2026-12-24T12:00:00.000Z",
     updatedAt: "2026-12-24T12:00:00.000Z",
   },
+
+  // ── COMMUNITY · NEW YEAR ──────────────────────────────────────────────────
+  {
+    id: "recap-2026",
+    date: "2027-01-01",
+    title: "Carousel — Our 2026, one month at a time (polaroids)",
+    format: "carousel",
+    pillar: "Community · Holiday",
+    channel: "Instagram Carousel",
+    images: [
+      img("recap-2026-navy-1.png", "Seamless polaroid carousel on navy, slide 1. Header: Our 2026 at Starling. January: a child in a knit hat shoveling snow. February begins: two children scooping colorful ice cubes."),
+      img("recap-2026-navy-2.png", "Slide 2. February: two children scooping colorful ice cubes into bowls. March: a Maria Montessori quote on a screen, “The greatest sign of success for a teacher is to be able to say, ‘The children are now working as if I did not exist.’”"),
+      img("recap-2026-navy-3.png", "Slide 3. April: a rock painted navy with the Starling bird and name in gold. May begins: children painting rocks and flower pots outside."),
+      img("recap-2026-navy-4.png", "Slide 4. May: children painting rocks and flower pots at a small outdoor table with a guide. June: a family smiling in front of a chalk-covered brick wall, their child in a hand-painted stole."),
+      img("recap-2026-navy-5.png", "Slide 5. July: four children sitting on a bench with popsicles. August begins: our team setting up the classroom."),
+      img("recap-2026-navy-6.png", "Slide 6. August: two members of our team measuring classroom furniture. September: a guide and a child working with the number rods on a rug."),
+      img("recap-2026-navy-7.png", "Slide 7. October: a toddler in a yellow raincoat at a pumpkin patch with an adult holding a pumpkin. November begins: a child washing dishes with a guide."),
+      img("recap-2026-navy-8.png", "Slide 8. November: a child washing a bowl at a child-sized sink with a guide. December: moveable alphabet words on a mat: santa, tree, hen, hat, gift. Sign-off: Happy New Year. @starlingmontessori"),
+    ],
+    caption:
+      "Our 2026, one month at a time.\n\nFrom shoveling snow in January to building words in December, thank you for sharing this year with us. It was a year of firsts, including the opening of our Primary Classroom, and we loved every small moment along the way.\n\nHappy New Year from all of us at Starling. We'll see you on January 5.",
+    hashtags: "#StarlingMontessori #StarlingFamily #HappyNewYear #CapitolHillDC #WashingtonDC",
+    cta: "",
+    bioLink: "/",
+    notes:
+      "Seamless 8-slide carousel: post all 8 in order so the polaroids line up across swipes. Navy version chosen; Seashell (recap-2026-*.png) and Pearly (recap-2026-pearly-*.png) versions are also rendered. Faces covered with Starling stickers in May, October and November. June: the chalk wall shows a child's name, so confirm the family is comfortable with it. October: the child in the background is not covered.",
+    locked: false,
+    status: "draft",
+    createdAt: "2026-12-31T12:00:00.000Z",
+    updatedAt: "2026-12-31T12:00:00.000Z",
+  },
 ];
 
 // Sort: dated posts ascending by date, backlog (date null) last. Ties broken by
